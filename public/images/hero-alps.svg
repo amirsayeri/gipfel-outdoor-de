@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1050" preserveAspectRatio="xMidYMid slice"><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#53655f"/><stop offset=".42" stop-color="#7d8b7f"/><stop offset="1" stop-color="#2d3b34"/></linearGradient>
+<radialGradient id="glow" cx="60%" cy="32%" r="48%"><stop stop-color="#e8dbb2" stop-opacity=".62"/><stop offset=".55" stop-color="#9cac9a" stop-opacity=".18"/><stop offset="1" stop-color="#6f8775" stop-opacity="0"/></radialGradient>
+<linearGradient id="fog" x2="0" y2="1"><stop stop-color="#b4c2b0" stop-opacity=".07"/><stop offset="1" stop-color="#d2d8c5" stop-opacity=".36"/></linearGradient>
+<linearGradient id="front" x2="0" y2="1"><stop stop-color="#34473b"/><stop offset="1" stop-color="#122018"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="24"/></filter><filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".4" numOctaves="3" seed="4"/></filter></defs>
+<rect width="1920" height="1050" fill="url(#sky)"/><rect width="1920" height="1050" fill="url(#glow)"/>
+<path d="M0 615L150 515L249 552L415 392L556 540L713 420L864 521L1089 285L1275 462L1427 363L1630 495L1805 370L1920 460V1050H0Z" fill="#81958b" opacity=".54"/>
+<path d="M0 709L170 622L300 668L495 455L585 525L745 493L871 584L1088 337L1244 552L1395 423L1622 612L1777 489L1920 617V1050H0Z" fill="#4f655b" opacity=".87"/>
+<path d="M1019 427L1088 337L1172 444L1130 429L1089 373L1067 411Z" fill="#e1e3d0" opacity=".55"/>
+<path d="M442 535L495 455L547 509L517 502L494 474L471 508Z" fill="#d3dccf" opacity=".43"/>
+<path d="M0 813L151 743L296 798L470 615L659 777L837 650L1047 780L1251 560L1428 741L1609 607L1774 766L1920 706V1050H0Z" fill="#304a3d"/>
+<path d="M0 944L245 794L472 891L742 719L924 843L1135 706L1339 841L1562 743L1773 827L1920 750V1050H0Z" fill="url(#front)"/>
+<path d="M0 818Q400 738 780 800T1920 758V1050H0Z" fill="url(#fog)" opacity=".3" filter="url(#soft)"/>
+<path d="M0 985L281 844L428 908L714 761L904 855L1130 747L1298 827L1513 756L1743 844L1920 792V1050H0Z" fill="#1b2e24" opacity=".92"/>
+<g transform="translate(1190 652)"><path d="M0 0Q12 -30 23 -47L10 -63L25 -90Q28 -101 40 -104Q54 -98 53 -81L59 -54L42 -33L45 0Z" fill="#151e18"/><path d="M24 -47L-4 -8M42 -32L72 -2" stroke="#151e18" stroke-width="12"/><path d="M11 0L-10 95M44 0L76 91" stroke="#151e18" stroke-width="13"/><path d="M80 -78L91 95" stroke="#141b16" stroke-width="5"/><path d="M2 -62L-26 6" stroke="#151e18" stroke-width="7"/></g>
+<rect width="1920" height="1050" filter="url(#noise)" opacity=".065" style="mix-blend-mode:soft-light"/>
+</svg>

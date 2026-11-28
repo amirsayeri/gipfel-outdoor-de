@@ -24,7 +24,7 @@ npm run preview
 
 - **Startseite** mit Hero, Produktkategorien, Bestseller-Sektion und Markenstory.
 - **Shop** mit Kategorien, Preisfilter in Euro, Sortierung und Suche.
-- **Produktdetails** mit Bildergalerie, Größen- und Farbauswahl sowie Mengenauswahl.
+- **Produktdetails** mit echtem Symbolfoto, Fotoquelle, Größen- und Farbauswahl sowie Mengenauswahl.
 - **Merkliste** und **Warenkorb**, gespeichert im lokalen Browser (`localStorage`).
 - **Demo-Checkout** ohne echte Zahlung oder Übertragung von Kundendaten.
 - **Kollektionen** und **Über uns**.
@@ -35,11 +35,15 @@ npm run preview
 Dies ist ausschließlich eine **Frontend-Demo**:
 
 - Keine Datenbank, kein Backend, keine API und kein echter Zahlungsprozess.
-- Produktdaten und Lagerzahlen sind Beispiele in `src/data/products.js`.
+- 50 Produkte in 5 Kategorien: 8 Rucksäcke, 12 Schuhe und Bekleidungsartikel, 12 Campingartikel, 8 Ausrüstungsartikel und 10 Accessoires.
+- Produktdaten, Bewertungen und Lagerzahlen sind Beispiele in `src/data/products.js`. Die zwölf ursprünglichen Produkt-IDs bleiben erhalten.
 - Alle Preise sind frei gewählte Demopreise in **EUR**, nicht als Umrechnung der ursprünglichen Toman-Preise zu verstehen.
 - Der Gutscheincode `PEAK10` gewährt nur innerhalb dieser Demo 10 % Rabatt.
 - Versand wird ab 150 € kostenlos angezeigt; das ist ebenfalls eine Demoregel.
-- Produktillustrationen sind als lokale SVG-Dateien unter `public/images` enthalten.
+- Alle 50 Produkte verwenden unterschiedliche echte Pexels-Fotografien anstelle der ursprünglichen SVG-Illustrationen. Auch Kategorien und Kollektionen verwenden die Katalogfotos.
+- Die Fotos sind illustrative Symbolbilder, keine verifizierten Lieferantenaufnahmen der fiktiven Modelle. Farb- und Größenoptionen ändern das Symbolfoto nicht.
+- Fotos werden über feste URLs von `images.pexels.com` geladen und benötigen eine Internetverbindung. `imageSource` enthält bei jedem Produkt den Link zur Originalaufnahme; die Detailseite verlinkt ebenfalls darauf. Lizenz: https://www.pexels.com/license/
+- Die bisherigen lokalen SVG-Dateien bleiben als ungenutzte Altbestände erhalten; die Landschaftsillustrationen werden weiterhin für die Markenbereiche verwendet.
 - Deutsche Texte, LTR-Layout und Schriften (Manrope/Inter) sind eingestellt.
 
 ## Projektstruktur

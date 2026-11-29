@@ -78,9 +78,19 @@ import {
 import {
   categories,
   products,
+  catalogPriceMax,
   formatPrice,
   formatNumber,
 } from "./data/products.js";
+
+const categoryImages = Object.fromEntries(
+  categories
+    .filter((category) => category.id !== "all")
+    .map((category) => [
+      category.id,
+      products.find((product) => product.category === category.id)?.image,
+    ]),
+);
 
 const StoreContext = createContext(null);
 const useStore = () => useContext(StoreContext);
@@ -437,7 +447,7 @@ function ProductCard({ product, index = 0 }) {
     >
       <div className="product-visual">
         <Link to={`/product/${product.id}`} className="product-img-wrap">
-          <img src={product.image} loading="lazy" alt={product.name} />
+          <img src={product.image} loading="lazy" decoding="async" alt={product.name} />
         </Link>
         {product.badge && (
           <span
@@ -589,7 +599,7 @@ function Home() {
             className="category-tile category-tile-large cat-backpack"
           >
             <div className="category-tile-illustration">
-              <img src="/images/gear-backpack.svg" alt="Rucksack" />
+              <img src={categoryImages.backpack} loading="lazy" decoding="async" alt="Wanderrucksack" />
             </div>
             <div className="category-tile-info">
               <span>01 / ALLES DABEI</span>
@@ -603,7 +613,7 @@ function Home() {
             </div>
           </Link>
           <Link to="/shop?cat=footwear" className="category-tile cat-footwear">
-            <img src="/images/gear-boots.svg" alt="Wanderschuhe" />
+            <img src={categoryImages.footwear} loading="lazy" decoding="async" alt="Wanderschuhe" />
             <div className="category-tile-info">
               <span>02 / SICHERER HALT</span>
               <h3>Schuhe & Bekleidung</h3>
@@ -616,7 +626,7 @@ function Home() {
             </div>
           </Link>
           <Link to="/shop?cat=camping" className="category-tile cat-camping">
-            <img src="/images/gear-tent.svg" alt="Campingzelt" />
+            <img src={categoryImages.camping} loading="lazy" decoding="async" alt="Trekkingzelt" />
             <div className="category-tile-info">
               <span>03 / DRAUSSEN SEIN</span>
               <h3>Camping</h3>
@@ -632,7 +642,7 @@ function Home() {
             to="/shop?cat=equipment"
             className="category-tile cat-equipment"
           >
-            <img src="/images/gear-headlamp.svg" alt="Technische Ausrüstung" />
+            <img src={categoryImages.equipment} loading="lazy" decoding="async" alt="Stirnlampe beim Camping" />
             <div className="category-tile-info">
               <span>04 / WEITER HINAUS</span>
               <h3>Technische Ausrüstung</h3>
@@ -698,8 +708,8 @@ function Home() {
           </Link>
           <div className="editorial-numbers">
             <div>
-              <strong>+12</strong>
-              <span>Produktkategorien</span>
+              <strong>{formatNumber(products.length)}</strong>
+              <span>Produkte im Sortiment</span>
             </div>
             <div>
               <strong>24/7</strong>
@@ -807,7 +817,7 @@ function Catalog() {
   const cat = params.get("cat") || "all";
   const [sort, setSort] = useState("featured");
   const [search, setSearch] = useState(params.get("q") || "");
-  const [maxPrice, setMaxPrice] = useState(250);
+  const [maxPrice, setMaxPrice] = useState(catalogPriceMax);
   const [mobileFilters, setMobileFilters] = useState(false);
   const [showCount, setShowCount] = useState(9);
   useEffect(() => {
@@ -901,7 +911,7 @@ function Catalog() {
             <input
               type="range"
               min="20"
-              max="250"
+              max={catalogPriceMax}
               step="10"
               value={maxPrice}
               onChange={(e) => setMaxPrice(Number(e.target.value))}
@@ -909,7 +919,7 @@ function Catalog() {
             />
             <div className="range-price">
               <span>Bis {formatPrice(maxPrice)}</span>
-              <span>250 €</span>
+              <span>{formatPrice(catalogPriceMax)}</span>
             </div>
           </div>
           <div className="filter-promo">
@@ -991,7 +1001,7 @@ function Catalog() {
                 className="btn btn-dark"
                 onClick={() => {
                   setCat("all");
-                  setMaxPrice(250);
+                  setMaxPrice(catalogPriceMax);
                   setSearch("");
                 }}
               >
@@ -1012,13 +1022,11 @@ function ProductDetail() {
   const [selectedColor, setSelectedColor] = useState(product?.colors?.[0]);
   const [qty, setQty] = useState(1);
   const [tab, setTab] = useState("desc");
-  const [gallery, setGallery] = useState(0);
   useEffect(() => {
     if (product) {
       setSelectedSize(product.sizes[0]);
       setSelectedColor(product.colors[0]);
       setQty(1);
-      setGallery(0);
     }
   }, [id]);
   if (!product) return <NotFound />;
@@ -1038,26 +1046,15 @@ function ProductDetail() {
         </div>
         <div className="detail-layout">
           <div className="detail-gallery">
-            <div className={`detail-main-photo variant-${gallery}`}>
-              <img src={product.image} alt={product.name} />
+            <div className="detail-main-photo">
+              <img src={product.image} decoding="async" alt={product.name} />
               <div className="gallery-caption">
-                GIPFEL GEAR / PRODUKTANSICHT {gallery + 1}
+                GIPFEL GEAR / PRODUKTFOTO
               </div>
             </div>
-            <div className="gallery-thumbs">
-              {[0, 1, 2].map((n) => (
-                <button
-                  key={n}
-                  className={`gallery-thumb variant-${n} ${gallery === n ? "selected" : ""}`}
-                  onClick={() => setGallery(n)}
-                >
-                  <img
-                    src={product.image}
-                    alt={`${product.name}, Ansicht ${n + 1}`}
-                  />
-                </button>
-              ))}
-            </div>
+            <a className="photo-credit" href={product.imageSource} target="_blank" rel="noopener noreferrer">
+              Produkt- und Bildquelle <ArrowUpRight size={13} />
+            </a>
           </div>
           <div className="detail-info">
             <span className="overline">GIPFEL / {product.en}</span>
@@ -1068,7 +1065,7 @@ function ProductDetail() {
               </span>
               <span>({formatNumber(product.reviews)} Bewertungen)</span>
               <span className="stock-dot" />
-              Auf Lager
+              Auf Lager (Demo)
             </div>
             <h1>{product.name}</h1>
             <p className="detail-desc">{product.desc}</p>
@@ -1545,13 +1542,7 @@ function Collections() {
         {categories
           .filter((c) => c.id !== "all")
           .map((cat, i) => {
-            const image = [
-              "/images/gear-backpack.svg",
-              "/images/gear-boots.svg",
-              "/images/gear-tent.svg",
-              "/images/gear-headlamp.svg",
-              "/images/gear-bottle.svg",
-            ][i];
+            const image = categoryImages[cat.id];
             return (
               <Link
                 to={`/shop?cat=${cat.id}`}
@@ -1561,7 +1552,7 @@ function Collections() {
                 <span className="collection-counter">
                   0{i + 1} / KOLLEKTION
                 </span>
-                <img src={image} alt={cat.label} />
+                <img src={image} loading="lazy" decoding="async" alt={cat.label} />
                 <div>
                   <span>{cat.en}</span>
                   <h2>{cat.label}</h2>

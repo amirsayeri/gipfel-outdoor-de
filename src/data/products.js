@@ -1,6 +1,6 @@
-// Deutsche Demodaten: 50 Produkte. Preise, Bewertungen und Bestände sind Beispiele.
-// Echte Symbolfotos: Pexels. Lizenz: https://www.pexels.com/license/
-// imageSource verweist auf die jeweilige Originalaufnahme; Bilder sind keine Lieferantenfotos.
+// Reale Produktmodelle mit zugehörigen Produktfotos. Stand: 29.11.2026.
+// Preise, Bewertungen und Bestände sind weiterhin Daten des Demo-Shops.
+// productSource dokumentiert die Modell- und Bildquelle; remoteImage dient der erneuten Bildpflege.
 export const categories = [
   {
     "id": "all",
@@ -40,106 +40,106 @@ export const categories = [
   }
 ];
 
-export const products = [
+const catalog = [
   {
     "id": "alpine-45",
-    "name": "Alpin 45 Trekkingrucksack",
-    "en": "ALPIN 45 L RUCKSACK",
+    "name": "Osprey Talon 22 Wanderrucksack",
+    "en": "OSPREY / TALON 22",
+    "brand": "Osprey",
+    "model": "Talon 22",
     "category": "backpack",
-    "price": 149,
-    "oldPrice": 169,
+    "price": 149.95,
     "rating": 4.9,
     "reviews": 128,
-    "image": "https://images.pexels.com/photos/2452391/pexels-photo-2452391.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "badge": "Bestseller",
     "sizes": [
-      "45 L",
-      "55 L"
+      "22 L"
     ],
     "colors": [
-      "#596746",
-      "#252b26",
-      "#b68b66"
+      "#587b56"
     ],
-    "desc": "Dein zuverlässiger Begleiter für lange Touren: leicht, bequem und robust.",
+    "desc": "Leichter Tagesrucksack für sportliche Wanderungen mit körpernahem AirScape-Tragesystem.",
     "features": [
-      "Wasserabweisendes Material",
-      "Belüftetes Rückensystem",
-      "Integrierte Regenhülle",
-      "Ergonomisch verstellbare Gurte"
+      "22 Liter Volumen",
+      "AirScape-Rückenpanel",
+      "Hüftgurttaschen",
+      "Befestigung für Wanderstöcke"
     ],
     "stock": 18,
-    "imageSource": "https://www.pexels.com/photo/photo-of-backpack-on-grass-2452391/"
+    "remoteImage": "https://amp.sportscheck.com/i/sportscheck/D1000010013628115?%24productimage_square%24=&fmt=jpg&w=600",
+    "productSource": "https://www.sportscheck.ch/osprey/osprey-talon-22-wanderrucksack-in-green-belt-black/387946d9dd428a.html?bvstate=pg%3A2%2Fct%3Ar",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "terra-boot",
-    "name": "Terra Pro Wanderschuhe",
-    "en": "TERRA PRO WANDERSCHUHE",
+    "name": "Salomon X Ultra 4 Mid GORE-TEX Wanderschuhe",
+    "en": "SALOMON / X ULTRA 4 MID GORE-TEX",
+    "brand": "Salomon",
+    "model": "X Ultra 4 Mid GORE-TEX",
     "category": "footwear",
-    "price": 189,
+    "price": 179.95,
     "rating": 4.8,
     "reviews": 96,
-    "image": "https://images.pexels.com/photos/10433248/pexels-photo-10433248.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "badge": "Neu",
     "sizes": [
       "40",
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "colors": [
-      "#a67a4e",
-      "#404342"
+      "#777650"
     ],
-    "desc": "Sicherer Halt auf steinigen und unebenen Wegen mit stabiler Knöchelstütze.",
+    "desc": "Mittelhoher Wanderschuh mit GORE-TEX-Membran und stabilisierendem ADV-C Chassis.",
     "features": [
-      "Rutschfeste Außensohle",
-      "Wasserabweisende Konstruktion",
-      "Stabiler Knöchelhalt",
-      "Herausnehmbare Einlegesohle"
+      "GORE-TEX-Membran",
+      "ADV-C Chassis",
+      "Contagrip-Außensohle",
+      "Verstärkter Zehenbereich"
     ],
     "stock": 12,
-    "imageSource": "https://www.pexels.com/photo/close-up-of-hiking-boots-10433248/"
+    "remoteImage": "https://photo.i-run.fr/salomon-x-ultra-4-mid-gore-tex-m-chaussures-homme-684088-1-sz.jpg",
+    "productSource": "https://www.i-run.de/herren/schuhe/wanderung/salomon/X-Ultra-4-Mid-Gore-Tex-Herren_fiche_124294.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "sky-tent",
-    "name": "SkyPeak 2-Personen-Zelt",
-    "en": "SKYPEAK 2-PERSONEN-ZELT",
+    "name": "MSR Hubba Hubba NX Trekkingzelt",
+    "en": "MSR / HUBBA HUBBA NX",
+    "brand": "MSR",
+    "model": "Hubba Hubba NX",
     "category": "camping",
-    "price": 229,
-    "oldPrice": 259,
+    "price": 449.95,
     "rating": 4.9,
     "reviews": 73,
-    "image": "https://images.pexels.com/photos/2609954/pexels-photo-2609954.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "badge": "-12 %",
     "sizes": [
-      "2 Personen",
-      "3 Personen"
+      "2 Personen"
     ],
     "colors": [
-      "#b4a577",
-      "#5f7656"
+      "#b9bcb3"
     ],
-    "desc": "Leichtes, wetterfestes Zelt für Nächte unter freiem Himmel.",
+    "desc": "Freistehendes Zweipersonenzelt mit zwei Eingängen für Trekkingtouren.",
     "features": [
-      "Schneller Aufbau",
-      "Wasserdichtes Außenzelt",
-      "Gute Belüftung",
-      "Kompakte Tragetasche"
+      "Für zwei Personen",
+      "Freistehende Konstruktion",
+      "Zwei Eingänge und Apsiden",
+      "Aluminiumgestänge"
     ],
     "stock": 9,
-    "imageSource": "https://www.pexels.com/photo/photo-of-tent-in-forest-2609954/"
+    "remoteImage": "https://sewel.pl/hpeciai/33d4b40d89e7eee4ad18b2e210b67a3f/pol_pl_Namiot-MSR-HUBBA-HUBBA-NX-41570_2.jpg",
+    "productSource": "https://sewel.pl/product-pol-41570-Namiot-MSR-HUBBA-HUBBA-NX.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "storm-jacket",
-    "name": "StormShield Hardshelljacke",
-    "en": "STORMSHIELD HARDSHELLJACKE",
+    "name": "Patagonia Torrentshell 3L Regenjacke",
+    "en": "PATAGONIA / TORRENTSHELL 3L",
+    "brand": "Patagonia",
+    "model": "Torrentshell 3L",
     "category": "footwear",
-    "price": 159,
+    "price": 199.95,
     "rating": 4.7,
     "reviews": 114,
-    "image": "https://images.pexels.com/photos/8765790/pexels-photo-8765790.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
       "S",
       "M",
@@ -147,455 +147,485 @@ export const products = [
       "XL"
     ],
     "colors": [
-      "#bd773b",
-      "#343e37",
-      "#c5bca8"
+      "#d6b649"
     ],
-    "desc": "Schutz vor Wind und Regen bei voller Bewegungsfreiheit.",
+    "desc": "Dreilagige Regenjacke mit H2No-Membran und Belüftung für wechselhaftes Wetter.",
     "features": [
-      "Winddicht und wasserabweisend",
+      "Dreilagige H2No-Konstruktion",
       "Verstellbare Kapuze",
-      "Belüftungsreißverschlüsse",
-      "Zwei geschützte Taschen"
+      "Unterarmbelüftung",
+      "In eigener Tasche verstaubar"
     ],
     "stock": 20,
-    "imageSource": "https://www.pexels.com/photo/woman-in-yellow-raincoat-hiking-through-the-forest-8765790/"
+    "remoteImage": "https://content.backcountry.com/images/items/1200/PAT/PATZ9H1/CABGOL.jpg",
+    "productSource": "https://www.backcountry.com/patagonia-torrentshell-3l-jacket-mens",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "thermal-bottle",
-    "name": "Thermo Edelstahlflasche 1 L",
-    "en": "THERMO EDELSTAHLFLASCHE",
+    "name": "Nalgene Wide Mouth Sustain 1 L Trinkflasche",
+    "en": "NALGENE / WIDE MOUTH SUSTAIN 1 L",
+    "brand": "Nalgene",
+    "model": "Wide Mouth Sustain 1 L",
     "category": "accessories",
-    "price": 39,
+    "price": 19.95,
     "rating": 4.6,
     "reviews": 84,
-    "image": "https://images.pexels.com/photos/7879841/pexels-photo-7879841.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
-      "750 ml",
       "1 L"
     ],
     "colors": [
-      "#abb7b2",
-      "#252b2c",
-      "#c48c65"
+      "#6f997f"
     ],
-    "desc": "Ob warm oder kalt: Dein Getränk bleibt unterwegs genau richtig temperiert.",
+    "desc": "Robuste wiederverwendbare Trinkflasche mit weiter Öffnung und gut lesbarer Skala.",
     "features": [
-      "Doppelwandiger Edelstahl",
-      "Auslaufsicherer Verschluss",
-      "Lange Temperaturhaltung",
-      "BPA-frei"
+      "1 Liter Volumen",
+      "Weithalsöffnung",
+      "BPA- und BPS-frei",
+      "Befestigter Schraubdeckel"
     ],
     "stock": 35,
-    "imageSource": "https://www.pexels.com/photo/a-person-holding-stainless-bottle-7879841/"
+    "remoteImage": "https://www.valhallatactical.com.au/cdn/shop/files/32oz-WM-Jade-Front-1.jpg?v=1738814618&width=800",
+    "productSource": "https://www.valhallatactical.com.au/products/nalgene-wide-mouth-sustain-bottle-1l",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "lumen-500",
-    "name": "Lumen 500 Stirnlampe",
-    "en": "LUMEN 500 STIRNLAMPE",
+    "name": "Petzl ACTIK CORE Stirnlampe",
+    "en": "PETZL / ACTIK CORE",
+    "brand": "Petzl",
+    "model": "ACTIK CORE",
     "category": "equipment",
-    "price": 55,
-    "oldPrice": 69,
+    "price": 74.95,
     "rating": 4.8,
     "reviews": 61,
-    "image": "https://images.pexels.com/photos/12106791/pexels-photo-12106791.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "badge": "Tipp",
-    "sizes": [
-      "500 Lumen"
-    ],
-    "colors": [
-      "#323b35",
-      "#d4b05e"
-    ],
-    "desc": "Zuverlässiges Licht für die Momente, in denen der Weg dunkel wird.",
-    "features": [
-      "500 Lumen Lichtleistung",
-      "Mehrere Leuchtmodi",
-      "Spritzwassergeschützt",
-      "Verstellbares Kopfband"
-    ],
-    "stock": 25,
-    "imageSource": "https://www.pexels.com/photo/man-in-a-winter-jacket-and-a-headlamp-next-to-a-tent-in-the-forest-12106791/"
-  },
-  {
-    "id": "sleep-10",
-    "name": "Expedition -10 Schlafsack",
-    "en": "EXPEDITION -10 SCHLAFSACK",
-    "category": "camping",
-    "price": 139,
-    "rating": 4.7,
-    "reviews": 48,
-    "image": "https://images.pexels.com/photos/6615999/pexels-photo-6615999.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "sizes": [
-      "Standard",
-      "Lang"
-    ],
-    "colors": [
-      "#b78358",
-      "#5d6e58"
-    ],
-    "desc": "Warm und gemütlich schlafen, selbst wenn die Temperaturen fallen.",
-    "features": [
-      "Mehrlagige Isolierung",
-      "Leicht und komprimierbar",
-      "Verstellbare Kapuze",
-      "Zwei-Wege-Reißverschluss"
-    ],
-    "stock": 14,
-    "imageSource": "https://www.pexels.com/photo/a-man-lying-down-in-a-sleeping-bag-6615999/"
-  },
-  {
-    "id": "trek-poles",
-    "name": "Trail Carbon Trekkingstöcke",
-    "en": "TRAIL CARBON TREKKINGSTÖCKE",
-    "category": "equipment",
-    "price": 69,
-    "rating": 4.8,
-    "reviews": 88,
-    "image": "https://images.pexels.com/photos/7625250/pexels-photo-7625250.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "sizes": [
-      "Paar"
-    ],
-    "colors": [
-      "#353a36",
-      "#c3a06b"
-    ],
-    "desc": "Mehr Stabilität bergauf und Entlastung für die Knie bergab.",
-    "features": [
-      "Höhenverstellbar",
-      "Ergonomische Griffe",
-      "Schnellverschlüsse",
-      "Leichte Bauweise"
-    ],
-    "stock": 29,
-    "imageSource": "https://www.pexels.com/photo/close-up-view-of-a-person-holding-two-trekking-poles-7625250/"
-  },
-  {
-    "id": "peak-stove",
-    "name": "Peak Micro Campingkocher",
-    "en": "PEAK MICRO CAMPINGKOCHER",
-    "category": "camping",
-    "price": 74,
-    "rating": 4.5,
-    "reviews": 57,
-    "image": "https://images.pexels.com/photos/36696294/pexels-photo-36696294.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#b8b4a8"
+      "#282d2b"
     ],
-    "desc": "Kompakter und stabiler Kocher für unkomplizierte Mahlzeiten draußen.",
+    "desc": "Vielseitige Stirnlampe mit aufladbarem CORE-Akku und Hybrid-Stromversorgung.",
     "features": [
+      "CORE-Akku enthalten",
+      "Auch mit AAA-Batterien nutzbar",
+      "Rotlichtmodus",
+      "Reflektierendes Kopfband"
+    ],
+    "stock": 25,
+    "remoteImage": "https://i1.t4s.cz/products/E99ABA/petzl-actik-core-hybrid-135501-e99aba.jpeg",
+    "productSource": "https://top4running.com/p/petzl-actik-core-e99aba",
+    "sourceCheckedAt": "2026-11-29"
+  },
+  {
+    "id": "sleep-10",
+    "name": "deuter Orbit 0° L Schlafsack",
+    "en": "DEUTER / ORBIT 0° L",
+    "brand": "deuter",
+    "model": "Orbit 0° L",
+    "category": "camping",
+    "price": 119.95,
+    "rating": 4.7,
+    "reviews": 48,
+    "sizes": [
+      "L"
+    ],
+    "colors": [
+      "#53828a"
+    ],
+    "desc": "Pflegeleichter Kunstfaserschlafsack in langer Ausführung mit konturierter Kapuze.",
+    "features": [
+      "Kunstfaserfüllung",
+      "Lange Ausführung",
+      "Konturierte Kapuze",
+      "Kompressionspacksack"
+    ],
+    "stock": 14,
+    "remoteImage": "https://static.insales-cdn.com/images/products/1/4810/432476874/3701521-3387-Orbit0_L-bay-steel-D-00.jpg",
+    "productSource": "https://www.deuter-shop.ru/collection/deuter-orbit/product/spalnik-deuter-orbit-0-l-2021",
+    "sourceCheckedAt": "2026-11-29"
+  },
+  {
+    "id": "trek-poles",
+    "name": "Black Diamond Trail Wanderstöcke",
+    "en": "BLACK DIAMOND / TRAIL",
+    "brand": "Black Diamond",
+    "model": "Trail",
+    "category": "equipment",
+    "price": 109.95,
+    "rating": 4.8,
+    "reviews": 88,
+    "sizes": [
+      "Paar"
+    ],
+    "colors": [
+      "#a43e38"
+    ],
+    "desc": "Verstellbare Aluminium-Wanderstöcke mit FlickLock-Klemmung.",
+    "features": [
+      "Aluminiumschäfte",
+      "FlickLock-Verstellung",
+      "Verstellbare Handschlaufen",
+      "Austauschbare Teller"
+    ],
+    "stock": 29,
+    "remoteImage": "https://dks.scene7.com/is/image/GolfGalaxy/18BDIATRLTRKPLSXXCAC?fmt=pjpeg&qlt=70&wid=600",
+    "productSource": "https://www.publiclands.com/p/black-diamond-trail-trekking-poles-18bdiatrltrkplsxxcac/18bdiatrltrkplsxxcac",
+    "sourceCheckedAt": "2026-11-29"
+  },
+  {
+    "id": "peak-stove",
+    "name": "MSR PocketRocket 2 Campingkocher",
+    "en": "MSR / POCKETROCKET 2",
+    "brand": "MSR",
+    "model": "PocketRocket 2",
+    "category": "camping",
+    "price": 54.95,
+    "rating": 4.5,
+    "reviews": 57,
+    "sizes": [
+      "Einheitsgröße"
+    ],
+    "colors": [
+      "#777b73"
+    ],
+    "desc": "Kleiner Gaskartuschenkocher mit klappbaren Topfauflagen für Touren mit leichtem Gepäck.",
+    "features": [
+      "Klappbare Topfauflagen",
       "Regulierbare Flamme",
-      "Robustes Metallgehäuse",
-      "Klappbar und kompakt",
-      "Einfach zu transportieren"
+      "WindClip-Windschutz",
+      "Kompaktes Transportformat"
     ],
     "stock": 34,
-    "imageSource": "https://www.pexels.com/photo/a-portable-camping-stove-in-action-outdoors-36696294/"
+    "remoteImage": "https://cdn.idealo.com/folder/Product/5356/3/5356371/s1_produktbild_max_1/msr-pocketrocket-2.jpg",
+    "productSource": "https://www.idealo.de/preisvergleich/OffersOfProduct/5356371_-pocketrocket-2-msr.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "summit-gloves",
-    "name": "Summit Pro Handschuhe",
-    "en": "SUMMIT PRO HANDSCHUHE",
+    "name": "Black Diamond Midweight ScreenTap Handschuhe",
+    "en": "BLACK DIAMOND / MIDWEIGHT SCREENTAP",
+    "brand": "Black Diamond",
+    "model": "Midweight ScreenTap",
     "category": "accessories",
-    "price": 35,
+    "price": 39.95,
     "rating": 4.6,
     "reviews": 32,
-    "image": "https://images.pexels.com/photos/35591365/pexels-photo-35591365.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
+      "XS",
+      "S",
       "M",
       "L",
       "XL"
     ],
     "colors": [
-      "#323b38",
-      "#9a715c"
+      "#262b29"
     ],
-    "desc": "Angenehme Wärme und sicherer Griff bei kaltem Wetter.",
+    "desc": "Stretch-Fleecehandschuhe mit leitfähigen Handflächen für Touchscreens.",
     "features": [
-      "Rutschfeste Handflächen",
-      "Wärmendes Innenmaterial",
-      "Verstellbarer Handgelenkverschluss",
-      "Flexible Passform"
+      "Stretch-Fleece",
+      "Touchscreen-kompatibel",
+      "Lederverstärkte Handflächen",
+      "Elastische Passform"
     ],
     "stock": 27,
-    "imageSource": "https://www.pexels.com/photo/close-up-of-black-glove-holding-snowflakes-35591365/"
+    "remoteImage": "https://eu.blackdiamondequipment.com/cdn/shop/files/801871_0002_MIDWEIGHT_SCREENTAP_GLOVES_BLACK_01.jpg?v=1745427931&width=800",
+    "productSource": "https://eu.blackdiamondequipment.com/products/midweight-screentap-gloves",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-cap",
-    "name": "Trail 5-Panel Cap",
-    "en": "TRAIL 5-PANEL CAP",
+    "name": "Patagonia P-6 Label Trad Cap Kappe",
+    "en": "PATAGONIA / P-6 LABEL TRAD CAP",
+    "brand": "Patagonia",
+    "model": "P-6 Label Trad Cap",
     "category": "accessories",
-    "price": 27,
+    "price": 39.95,
     "rating": 4.7,
     "reviews": 40,
-    "image": "https://images.pexels.com/photos/18277115/pexels-photo-18277115.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
-      "Verstellbar"
+      "One Size"
     ],
     "colors": [
-      "#c5b583",
-      "#555f4c",
-      "#252a27"
+      "#252a28"
     ],
-    "desc": "Leicht, atmungsaktiv und ideal für sonnige Tage auf dem Trail.",
+    "desc": "Klassische Sechs-Panel-Kappe aus Bio-Baumwolle mit verstellbarem Verschluss.",
     "features": [
-      "Atmungsaktives Gewebe",
-      "Verstellbarer Verschluss",
-      "Sehr geringes Gewicht",
-      "Schützender Schirm"
+      "Bio-Baumwoll-Canvas",
+      "Sechs-Panel-Konstruktion",
+      "NetPlus-Schirm",
+      "Verstellbarer Verschluss"
     ],
     "stock": 42,
-    "imageSource": "https://www.pexels.com/photo/portrait-of-a-young-woman-wearing-a-baseball-cap-18277115/"
+    "remoteImage": "https://www.patagonia.co.nz/cdn/shop/files/38296_BLK_1780x.png?v=1723683050&width=800",
+    "productSource": "https://www.patagonia.co.nz/products/p-6-label-trad-cap-38296-blk",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "ridge-glasses",
-    "name": "Ridge Sport-Sonnenbrille",
-    "en": "RIDGE SPORT-SONNENBRILLE",
+    "name": "Julbo Shield Sonnenbrille",
+    "en": "JULBO / SHIELD",
+    "brand": "Julbo",
+    "model": "Shield",
     "category": "accessories",
-    "price": 95,
+    "price": 159.95,
     "rating": 4.9,
     "reviews": 29,
-    "image": "https://images.pexels.com/photos/25389284/pexels-photo-25389284.jpeg?auto=compress&cs=tinysrgb&w=960",
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#262c27",
-      "#a27d50"
+      "#7c5b43"
     ],
-    "desc": "Leichte Sportbrille mit zuverlässigem Schutz bei starker Sonneneinstrahlung.",
+    "desc": "Technische Bergsportbrille mit abnehmbaren Seitenteilen und rutschfestem Sitz.",
     "features": [
-      "UV400-Schutz",
-      "Leichter, stabiler Rahmen",
-      "Sportlicher Sitz",
-      "Schützende Aufbewahrungstasche"
+      "Abnehmbare Seitenteile",
+      "Air-Flow-Belüftung",
+      "Grip-Tech-Bügel",
+      "Grip-Nose-Nasenauflage"
     ],
     "stock": 17,
-    "imageSource": "https://www.pexels.com/photo/brown-sunglasses-against-a-white-background-25389284/"
+    "remoteImage": "https://media.cdnws.com/_i/16981/51422/2002/26/shield-j5065051-main.jpeg",
+    "productSource": "https://www.acheter-lunettes.com/solaire-julbo/homme-2/lunettes-julbo-shield-j5065051-reactiv-polarise-cat-2-a-4.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-daypack-24",
-    "name": "Trail 24 Tagesrucksack",
-    "en": "TRAIL 24 TAGESRUCKSACK",
+    "name": "Osprey Stratos 36 Wanderrucksack",
+    "en": "OSPREY / STRATOS 36",
+    "brand": "Osprey",
+    "model": "Stratos 36",
     "category": "backpack",
-    "price": 89,
+    "price": 219.95,
     "rating": 4.7,
     "reviews": 18,
     "sizes": [
-      "24 L"
+      "36 L"
     ],
     "colors": [
-      "#6f7558",
-      "#303b32"
+      "#486e75"
     ],
-    "desc": "Kompakter Tagesrucksack für Waldwege und spontane Ausflüge.",
+    "desc": "Belüfteter Wanderrucksack mit AirSpeed-Netzrücken und integriertem Regenschutz.",
     "features": [
-      "Übersichtliches Hauptfach",
-      "Verstellbare Schultergurte",
-      "Platz für Trinkflasche und Proviant",
-      "Praktische Außentaschen"
+      "36 Liter Volumen",
+      "AirSpeed-Netzrücken",
+      "Integrierte Regenhülle",
+      "Trinksystemfach"
     ],
     "stock": 12,
-    "image": "https://images.pexels.com/photos/9303525/pexels-photo-9303525.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/photo-of-a-rucksack-beside-a-rope-9303525/"
+    "remoteImage": "https://www.backcountry.com/images/items/1200/OSP/OSPZ1RZ/NIRBLU.jpg",
+    "productSource": "https://www.backcountry.com/osprey-packs-stratos-36l-backpack",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-pack-32",
-    "name": "Forest 32 Wanderrucksack",
-    "en": "FOREST 32 WANDERRUCKSACK",
+    "name": "Osprey Atmos AG 65 Trekkingrucksack",
+    "en": "OSPREY / ATMOS AG 65",
+    "brand": "Osprey",
+    "model": "Atmos AG 65",
     "category": "backpack",
-    "price": 119,
+    "price": 329.95,
     "rating": 4.8,
     "reviews": 21,
+    "sizes": [
+      "65 L"
+    ],
+    "colors": [
+      "#536347"
+    ],
+    "desc": "Mehrtagestourenrucksack mit AntiGravity-Tragesystem und vielen zugänglichen Fächern.",
+    "features": [
+      "65 Liter Volumen",
+      "AntiGravity-Tragesystem",
+      "Seitliche Reißverschlusszugänge",
+      "Integrierte Regenhülle"
+    ],
+    "stock": 13,
+    "remoteImage": "https://cdn-general.cybassets.com/media/W1siZiIsIjMwNTgwL3Byb2R1Y3RzLzUwNTkzODcyLzE3Mjk3NDE2NTBfYWE0ZWM3M2UxMGUzZDA1OTMyMmIuanBlZyJdLFsicCIsInRodW1iIiwiMjA0OHgyMDQ4Il1d.jpeg?sha=2777b3fff58928a0",
+    "productSource": "https://tianlan.cyberbiz.co/products/m84448610",
+    "sourceCheckedAt": "2026-11-29"
+  },
+  {
+    "id": "summit-pack-55",
+    "name": "deuter Futura 32 Wanderrucksack",
+    "en": "DEUTER / FUTURA 32",
+    "brand": "deuter",
+    "model": "Futura 32",
+    "category": "backpack",
+    "price": 189.95,
+    "rating": 4.6,
+    "reviews": 24,
     "sizes": [
       "32 L"
     ],
     "colors": [
-      "#526b45",
-      "#454b3e"
+      "#477a87"
     ],
-    "desc": "Vielseitiger Wanderrucksack für ausgedehnte Tage im Grünen.",
+    "desc": "Technischer Wanderrucksack mit Aircomfort-Netzrücken für längere Tagestouren.",
     "features": [
-      "Gepolsterte Schultergurte",
-      "Seitliche Kompression",
-      "Befestigungsmöglichkeiten außen",
-      "Zugängliches Deckelfach"
-    ],
-    "stock": 13,
-    "image": "https://images.pexels.com/photos/20446195/pexels-photo-20446195.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/backpack-hanging-on-a-tree-20446195/"
-  },
-  {
-    "id": "summit-pack-55",
-    "name": "Summit 55 Trekkingrucksack",
-    "en": "SUMMIT 55 TREKKINGRUCKSACK",
-    "category": "backpack",
-    "price": 199,
-    "rating": 4.6,
-    "reviews": 24,
-    "sizes": [
-      "55 L"
-    ],
-    "colors": [
-      "#40473c",
-      "#8a805d"
-    ],
-    "desc": "Geräumiger Begleiter für mehrtägige Touren mit umfangreicher Ausrüstung.",
-    "features": [
-      "Großes Hauptfach",
-      "Anpassbares Tragesystem",
-      "Hüftgurt mit Polsterung",
-      "Seitliche Aufbewahrungsfächer"
+      "32 Liter Volumen",
+      "Aircomfort-Rückensystem",
+      "Separates Bodenfach",
+      "Elastische Fronttasche"
     ],
     "stock": 14,
-    "image": "https://images.pexels.com/photos/31841571/pexels-photo-31841571.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/lonely-backpack-in-grassy-field-at-dusk-31841571/"
+    "remoteImage": "https://shop-lagazoi.com/cdn/shop/products/3400821-1358-Futura_32_reef-D-00_1__46541.png?v=1716481579&width=800",
+    "productSource": "https://shop-lagazoi.com/products/deuter-futura-32",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "wander-daypack-18",
-    "name": "Wander 18 Tagesrucksack",
-    "en": "WANDER 18 TAGESRUCKSACK",
+    "name": "deuter Aircontact Core 50+10 Trekkingrucksack",
+    "en": "DEUTER / AIRCONTACT CORE 50+10",
+    "brand": "deuter",
+    "model": "Aircontact Core 50+10",
     "category": "backpack",
-    "price": 69,
+    "price": 279.95,
     "rating": 4.9,
     "reviews": 27,
     "sizes": [
-      "18 L"
+      "50 + 10 L"
     ],
     "colors": [
-      "#aa493f",
-      "#383f3a"
+      "#a78b46"
     ],
-    "desc": "Ein leichter Rucksack für kurze Wanderungen und den Alltag unterwegs.",
+    "desc": "Verstellbarer Trekkingrucksack mit zusätzlichem Volumen und großer Frontöffnung.",
     "features": [
-      "Kompakte Form",
-      "Handlicher Tragegriff",
-      "Verstellbare Gurte",
-      "Praktisches Frontfach"
+      "50 plus 10 Liter Volumen",
+      "Verstellbares Rückensystem",
+      "U-förmige Frontöffnung",
+      "Bewegliche VariFlex-Hüftflossen"
     ],
     "stock": 15,
-    "image": "https://images.pexels.com/photos/21693976/pexels-photo-21693976.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-backpack-hanging-on-a-tree-trunk-21693976/"
+    "remoteImage": "https://www.deuter.com/media/1a/46/b4/1772735893/aircontact-core-50-10-0-savanna-nori-3774685f5d796cf9039df7457c1b3d15.png",
+    "productSource": "https://www.deuter.com/us-en/aircontact-core-50-10/4046051191430",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "ridge-pack-40",
-    "name": "Ridge 40 Tourenrucksack",
-    "en": "RIDGE 40 TOURENRUCKSACK",
+    "name": "Gregory Baltoro 65 Trekkingrucksack",
+    "en": "GREGORY / BALTORO 65",
+    "brand": "Gregory",
+    "model": "Baltoro 65",
     "category": "backpack",
-    "price": 139,
+    "price": 349.95,
     "rating": 4.5,
     "reviews": 30,
     "sizes": [
-      "40 L"
+      "65 L"
     ],
     "colors": [
-      "#3f6b86",
-      "#374039"
+      "#45647a"
     ],
-    "desc": "Tourenrucksack mit Platz für Kleidung, Verpflegung und deine Wanderausrüstung.",
+    "desc": "Geräumiger Trekkingrucksack für mehrtägige Touren mit belüftetem Tragesystem.",
     "features": [
-      "Vielseitige Fächeraufteilung",
-      "Seitliche Netztaschen",
-      "Kompressionsriemen",
-      "Befestigung für Wanderstöcke"
+      "65 Liter Volumen",
+      "AirCushion-Rückenpolster",
+      "Schlafsackfach",
+      "Regenhülle enthalten"
     ],
     "stock": 16,
-    "image": "https://images.pexels.com/photos/31454477/pexels-photo-31454477.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/blue-backpack-and-hiking-gear-against-wall-31454477/"
+    "remoteImage": "https://www.backcountry.com/images/items/1200/GRE/GREZ0CC/STEBLU.jpg",
+    "productSource": "https://www.backcountry.com/gregory-baltoro-65l-backpack",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "photo-trail-30",
-    "name": "Photo Trail 30 Outdoor-Rucksack",
-    "en": "PHOTO TRAIL 30 OUTDOOR-RUCKSACK",
+    "name": "Fjällräven Kajka 65 Trekkingrucksack",
+    "en": "FJÄLLRÄVEN / KAJKA 65",
+    "brand": "Fjällräven",
+    "model": "Kajka 65",
     "category": "backpack",
-    "price": 159,
+    "price": 399.95,
     "rating": 4.7,
     "reviews": 33,
     "sizes": [
-      "30 L"
+      "65 L"
     ],
     "colors": [
-      "#424b3e",
-      "#7b715e"
+      "#78805c"
     ],
-    "desc": "Für Ausflüge, bei denen Kamera, Proviant und zusätzliche Kleidung mitkommen.",
+    "desc": "Robuster Trekkingrucksack mit Holzrahmen und großzügigen Zugriffsmöglichkeiten.",
     "features": [
-      "Gut zugängliches Hauptfach",
-      "Außenliegende Befestigungsschlaufen",
-      "Gepolsterter Rücken",
-      "Verstellbarer Brustgurt"
+      "65 Liter Volumen",
+      "Holzrahmen-Tragesystem",
+      "Front- und Deckelzugang",
+      "Integrierte Regenhülle"
     ],
     "stock": 17,
-    "image": "https://images.pexels.com/photos/18352960/pexels-photo-18352960.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-backpack-standing-on-a-rock-18352960/"
+    "remoteImage": "https://content.backcountry.com/images/items/1200/FJR/FJRZ0V9/GRE.jpg",
+    "productSource": "https://www.backcountry.com/fjallraven-kajka-65l-backpack",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "heritage-pack-20",
-    "name": "Heritage 20 Freizeitrucksack",
-    "en": "HERITAGE 20 FREIZEITRUCKSACK",
+    "name": "Quechua NH Arpenaz 100 20 L Wanderrucksack",
+    "en": "QUECHUA / NH ARPENAZ 100 20 L",
+    "brand": "Quechua",
+    "model": "NH Arpenaz 100 20 L",
     "category": "backpack",
-    "price": 79,
+    "price": 24.95,
     "rating": 4.8,
     "reviews": 36,
     "sizes": [
       "20 L"
     ],
     "colors": [
-      "#813b43",
-      "#574338"
+      "#242927"
     ],
-    "desc": "Klassischer Freizeitrucksack für gemütliche Wege und kleine Reisen.",
+    "desc": "Kompakter Tagesrucksack mit leicht zugänglichen Fächern für kurze Wanderungen.",
     "features": [
-      "Rollbarer Verschluss",
-      "Klassische Riemenoptik",
-      "Handliches Tagesformat",
-      "Übersichtliche Innentasche"
+      "20 Liter Volumen",
+      "Gepolsterte Schultergurte",
+      "Seitliche Netztaschen",
+      "Brustgurt"
     ],
     "stock": 18,
-    "image": "https://images.pexels.com/photos/8266907/pexels-photo-8266907.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-backpack-beside-tree-logs-8266907/"
+    "remoteImage": "https://contents.mediadecathlon.com/p2039842/f0b187a77cc1578c96f122cbeeee6143/p2039842.jpg",
+    "productSource": "https://www.decathlon.in/p/8529024/hiking-backpack-20-l-nh-arpenaz-100",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "canyon-mid",
-    "name": "Canyon Mid Wanderschuhe",
-    "en": "CANYON MID WANDERSCHUHE",
+    "name": "Salomon Quest 4 GORE-TEX Trekkingstiefel",
+    "en": "SALOMON / QUEST 4 GORE-TEX",
+    "brand": "Salomon",
+    "model": "Quest 4 GORE-TEX",
     "category": "footwear",
-    "price": 169,
+    "price": 229.95,
     "rating": 4.6,
     "reviews": 39,
     "sizes": [
-      "38",
-      "39",
       "40",
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "colors": [
-      "#71533b",
-      "#333c35"
+      "#71664e"
     ],
-    "desc": "Wanderschuhe für wechselhafte Waldwege und abwechslungsreiche Tagestouren.",
+    "desc": "Stützender Trekkingstiefel für Touren mit Gepäck und anspruchsvolle Wege.",
     "features": [
-      "Profilierte Laufsohle",
-      "Mittelhoher Schaft",
-      "Gepolsterter Einstieg",
-      "Anpassbare Schnürung"
+      "GORE-TEX-Membran",
+      "ADV-C 4D Chassis",
+      "Nubukleder-Obermaterial",
+      "All Terrain Contagrip"
     ],
     "stock": 19,
-    "image": "https://images.pexels.com/photos/7624977/pexels-photo-7624977.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/low-angle-shot-of-a-person-wearing-hiking-shoes-7624977/"
+    "remoteImage": "https://shop.gohunt.com/cdn/shop/files/Salomon-Quest-4---2.jpg?v=1741115324&width=800",
+    "productSource": "https://shop.gohunt.com/products/salomon-quest-4-gtx?variant=44982272426178",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "rocky-trek",
-    "name": "Rocky Trek Outdoor-Stiefel",
-    "en": "ROCKY TREK OUTDOOR-STIEFEL",
+    "name": "Merrell Moab 3 Mid Waterproof Wanderschuhe",
+    "en": "MERRELL / MOAB 3 MID WATERPROOF",
+    "brand": "Merrell",
+    "model": "Moab 3 Mid Waterproof",
     "category": "footwear",
-    "price": 149,
+    "price": 149.95,
     "rating": 4.9,
     "reviews": 42,
     "sizes": [
@@ -607,119 +637,127 @@ export const products = [
       "45"
     ],
     "colors": [
-      "#91754f",
-      "#5b5a4a"
+      "#786b55"
     ],
-    "desc": "Stabile Outdoor-Stiefel für steinige Pfade und trockene Landschaften.",
+    "desc": "Bewährter mittelhoher Wanderschuh mit wasserdichter Membran und griffiger Vibram-Sohle.",
     "features": [
-      "Griffiges Sohlenprofil",
-      "Verstärkter Zehenbereich",
-      "Hohe Schnürung",
-      "Gepolsterte Zunge"
+      "Wasserdichte Membran",
+      "Veloursleder und Mesh",
+      "Vibram-Außensohle",
+      "Schützende Zehenkappe"
     ],
     "stock": 20,
-    "image": "https://images.pexels.com/photos/11280664/pexels-photo-11280664.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/person-wearing-hiking-shoes-11280664/"
+    "remoteImage": "https://thekit.wolverineworldwide.com/match/media_lookup/MRLM-J035839Z-010626-F26-000/?preset=dw-large",
+    "productSource": "https://www.merrell.com/US/en/moab-3-mid-waterproof/195020621875.html?reviews=true",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-hike",
-    "name": "Forest Hike Wanderschuhe",
-    "en": "FOREST HIKE WANDERSCHUHE",
+    "name": "LOWA Renegade GTX Mid Wanderschuhe",
+    "en": "LOWA / RENEGADE GTX MID",
+    "brand": "LOWA",
+    "model": "Renegade GTX Mid",
     "category": "footwear",
-    "price": 159,
+    "price": 219.95,
     "rating": 4.5,
     "reviews": 45,
     "sizes": [
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ],
-    "colors": [
-      "#806c4b",
-      "#43483c"
-    ],
-    "desc": "Bequeme Wanderschuhe für lange Spaziergänge und herbstliche Waldtouren.",
-    "features": [
-      "Strukturierte Außensohle",
-      "Stützender Schaft",
-      "Textiler Innenbereich",
-      "Robuste Schnürösen"
-    ],
-    "stock": 21,
-    "image": "https://images.pexels.com/photos/20446203/pexels-photo-20446203.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/close-up-of-a-person-wearing-outdoor-shoes-standing-in-a-forest-20446203/"
-  },
-  {
-    "id": "sandstone-boot",
-    "name": "Sandstone Mid Trekkingstiefel",
-    "en": "SANDSTONE MID TREKKINGSTIEFEL",
-    "category": "footwear",
-    "price": 179,
-    "rating": 4.7,
-    "reviews": 48,
-    "sizes": [
-      "39",
       "40",
       "41",
       "42",
       "43",
-      "44"
+      "44",
+      "45"
     ],
     "colors": [
-      "#c0a77d",
-      "#645643"
+      "#675343"
     ],
-    "desc": "Trekkingstiefel in natürlichen Farben für deine nächste Tour.",
+    "desc": "Vielseitiger Wanderstiefel aus Nubukleder mit GORE-TEX-Futter und MONOWRAP-Unterstützung.",
     "features": [
-      "Mittelhoher Schnitt",
-      "Verstärkter Fersenbereich",
-      "Profilierte Sohle",
-      "Gepolsterter Knöchelbereich"
+      "Nubukleder-Obermaterial",
+      "GORE-TEX-Futter",
+      "MONOWRAP-Rahmen",
+      "Vibram-EVO-Laufsohle"
     ],
-    "stock": 22,
-    "image": "https://images.pexels.com/photos/8868319/pexels-photo-8868319.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/close-up-of-shoes-8868319/"
+    "stock": 21,
+    "remoteImage": "https://www.bremmerschoenen.nl/pimages/cache/813000002_2.crop-663-750.jpg",
+    "productSource": "https://www.bremmerschoenen.nl/lowa-wandelschoen-hoog-bruin-00000109-30-outdoor-outdoor-schoenen-hoog-heren-lm310945-0442-renegade-gtx-mid",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
-    "id": "creek-walker",
-    "name": "Creek Walker Outdoor-Schuhe",
-    "en": "CREEK WALKER OUTDOOR-SCHUHE",
+    "id": "sandstone-boot",
+    "name": "Meindl Kansas GTX Trekkingstiefel",
+    "en": "MEINDL / KANSAS GTX",
+    "brand": "Meindl",
+    "model": "Kansas GTX",
     "category": "footwear",
-    "price": 139,
-    "rating": 4.8,
-    "reviews": 51,
+    "price": 249.95,
+    "rating": 4.7,
+    "reviews": 48,
     "sizes": [
-      "38",
-      "39",
       "40",
       "41",
       "42",
-      "43"
+      "43",
+      "44",
+      "45"
     ],
     "colors": [
-      "#63705d",
-      "#3d473b"
+      "#72624d"
     ],
-    "desc": "Vielseitige Outdoor-Schuhe für Touren zwischen Wald und Bachlauf.",
+    "desc": "Trekkingstiefel aus Leder mit wasserdichtem Futter und anpassbarer Schnürung.",
     "features": [
-      "Griffiges Profil",
-      "Schnürung mit Ösen",
-      "Gepolsterte Ferse",
-      "Robuster Obermaterial-Mix"
+      "GORE-TEX-Membran",
+      "Leder-Obermaterial",
+      "DIGAfix-Schnürsystem",
+      "Meindl-Multigrip-Laufsohle"
+    ],
+    "stock": 22,
+    "remoteImage": "https://media.globetrotter.de/detail/177850026_b_kansas_gtx_meindl.jpg",
+    "productSource": "https://www.globetrotter.de/meindl-trekkingstiefel-herren-kansas-gtx-altloden-1075993/",
+    "sourceCheckedAt": "2026-11-29"
+  },
+  {
+    "id": "creek-walker",
+    "name": "SCARPA Rush TRK GTX Wanderschuhe",
+    "en": "SCARPA / RUSH TRK GTX",
+    "brand": "SCARPA",
+    "model": "Rush TRK GTX",
+    "category": "footwear",
+    "price": 219.95,
+    "rating": 4.8,
+    "reviews": 51,
+    "sizes": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "colors": [
+      "#8b6544"
+    ],
+    "desc": "Stabiler Wanderstiefel mit GORE-TEX-Futter und bewegungsfreundlichem Schaftabschluss.",
+    "features": [
+      "GORE-TEX-Futter",
+      "3D Auto-Fit-Kragen",
+      "PRESA-TRK-01-Laufsohle",
+      "Stabilisierender DST-Rahmen"
     ],
     "stock": 23,
-    "image": "https://images.pexels.com/photos/4923342/pexels-photo-4923342.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/hiking-boots-in-close-up-4923342/"
+    "remoteImage": "https://www.sportsonline.ch/media/a3/7f/12/1652085927/scarpa-rush-trek-gtx-wanderschuhe-braun-63140g-m-743-2.jpg",
+    "productSource": "https://www.sportsonline.ch/scarpa-rush-trek-gtx-herren-wanderschuhe-390831-63140g-m-743-420",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "rainline-shell",
-    "name": "Rainline Outdoor-Regenjacke",
-    "en": "RAINLINE OUTDOOR-REGENJACKE",
+    "name": "Columbia Watertight II Regenjacke",
+    "en": "COLUMBIA / WATERTIGHT II",
+    "brand": "Columbia",
+    "model": "Watertight II",
     "category": "footwear",
-    "price": 119,
+    "price": 89.95,
     "rating": 4.6,
     "reviews": 54,
     "sizes": [
@@ -729,115 +767,121 @@ export const products = [
       "XL"
     ],
     "colors": [
-      "#2d3432",
-      "#566357"
+      "#24292b"
     ],
-    "desc": "Eine unkomplizierte Regenjacke für wechselhafte Tage draußen.",
+    "desc": "Leichte, verstaubare Regenjacke mit Omni-Tech-Membran und vollständig versiegelten Nähten.",
     "features": [
-      "Kapuze mit Anpassung",
-      "Durchgehender Reißverschluss",
-      "Verstellbare Ärmelabschlüsse",
-      "Praktische Seitentaschen"
+      "Omni-Tech-Membran",
+      "Versiegelte Nähte",
+      "Verstellbare Kapuze",
+      "Reißverschlusstaschen"
     ],
     "stock": 24,
-    "image": "https://images.pexels.com/photos/10799617/pexels-photo-10799617.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/person-in-black-hoodie-jacket-standing-near-the-waterfalls-10799617/"
+    "remoteImage": "https://www.columbia.mx/cdn/shop/files/1533891_012_f_om-0.jpg?v=1744645668&width=800",
+    "productSource": "https://www.columbia.mx/products/chamarra-hombre-columbia-watertight-ii-jacket",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-raincoat",
-    "name": "Forest Trail Regenmantel",
-    "en": "FOREST TRAIL REGENMANTEL",
+    "name": "Rab Microlight Alpine Daunenjacke",
+    "en": "RAB / MICROLIGHT ALPINE",
+    "brand": "Rab",
+    "model": "Microlight Alpine",
     "category": "footwear",
-    "price": 99,
+    "price": 249.95,
     "rating": 4.9,
     "reviews": 57,
     "sizes": [
-      "XS",
       "S",
       "M",
       "L",
       "XL"
     ],
     "colors": [
-      "#d3b539",
-      "#434e3b"
+      "#436785"
     ],
-    "desc": "Länger geschnittener Regenmantel für ruhige Wege bei grauem Wetter.",
+    "desc": "Kompakte Daunenjacke mit Kapuze für kühle Tage am Berg und unterwegs.",
     "features": [
-      "Längere Passform",
-      "Schützende Kapuze",
-      "Druckknopfleiste",
-      "Bewegungsfreundlicher Schnitt"
+      "700-FP-Daunenfüllung",
+      "Pertex-Quantum-Außenmaterial",
+      "Angeschnittene Kapuze",
+      "Reißverschlusstaschen"
     ],
     "stock": 25,
-    "image": "https://images.pexels.com/photos/23174984/pexels-photo-23174984.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/back-view-of-a-person-in-a-yellow-coat-walking-in-a-forest-23174984/"
+    "remoteImage": "https://www.trekitt.co.uk/images/products/M/Mi/Microlight_Alpine_Jacket_OrionBlue_QDB_12_ORB.jpg?format=jpg&width=800",
+    "productSource": "https://www.trekitt.co.uk/outdoor-jackets/insulated-jackets/rab-mens-microlight-alpine-jacket-orion-blue__47424",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "alpine-puffer",
-    "name": "Alpine Loft Steppjacke",
-    "en": "ALPINE LOFT STEPPJACKE",
+    "name": "The North Face Quest Regenjacke",
+    "en": "THE NORTH FACE / QUEST",
+    "brand": "The North Face",
+    "model": "Quest",
     "category": "footwear",
-    "price": 149,
+    "price": 129.95,
     "rating": 4.5,
     "reviews": 60,
     "sizes": [
       "S",
       "M",
       "L",
-      "XL",
-      "XXL"
+      "XL"
     ],
     "colors": [
-      "#282f2f",
-      "#65705a"
+      "#71725b"
     ],
-    "desc": "Steppjacke für kühle Morgen und Pausen nach einer langen Wanderung.",
+    "desc": "Regenjacke mit zweilagigem DryVent-Material und verstellbarer Kapuze.",
     "features": [
-      "Gesteppte Kammern",
-      "Hoher Kragen",
-      "Seitliche Taschen",
-      "Bequemer Schnitt"
+      "DryVent-Material",
+      "Verschweißte Nähte",
+      "Verstellbarer Saum",
+      "Zwei Reißverschlusstaschen"
     ],
     "stock": 26,
-    "image": "https://images.pexels.com/photos/7625306/pexels-photo-7625306.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/man-in-black-bubble-jacket-walking-on-wooden-pathway-in-the-middle-of-forest-7625306/"
+    "remoteImage": "https://cdn.plutosport.com/a/ProductMedia/The%20North%20Face/P.TNF.JACK.2162/The-North-Face-Quest-Jas-Heren_10-2210281200.jpg?33=&profile=product_page_image_medium",
+    "productSource": "https://www.plutosport.nl/the-north-face-quest-jas-heren-nf00a8az-uxe",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "cloud-fleece",
-    "name": "Cloud Fleece Outdoor-Jacke",
-    "en": "CLOUD FLEECE OUTDOOR-JACKE",
+    "name": "Patagonia Better Sweater Fleecejacke",
+    "en": "PATAGONIA / BETTER SWEATER",
+    "brand": "Patagonia",
+    "model": "Better Sweater",
     "category": "footwear",
-    "price": 89,
+    "price": 149.95,
     "rating": 4.7,
     "reviews": 63,
     "sizes": [
-      "XS",
       "S",
       "M",
-      "L"
+      "L",
+      "XL"
     ],
     "colors": [
-      "#e1d9cb",
-      "#a8a28f"
+      "#292e2c"
     ],
-    "desc": "Weiche Fleecejacke als zusätzliche Schicht an kühlen Tagen.",
+    "desc": "Fleecejacke in Strickoptik mit durchgehendem Reißverschluss und praktischer Brusttasche.",
     "features": [
-      "Weiche Fleeceoberfläche",
-      "Hoher Kragen",
-      "Durchgehender Frontzipper",
-      "Entspannte Passform"
+      "Recyceltes Polyester",
+      "Strickoptik außen",
+      "Stehkragen",
+      "Brusttasche mit Reißverschluss"
     ],
     "stock": 27,
-    "image": "https://images.pexels.com/photos/6712069/pexels-photo-6712069.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/woman-in-fleece-jacket-on-snow-covered-ground-6712069/"
+    "remoteImage": "https://www.bfgcdn.com/1500_1500_90/005-2893-0111/patagonia-better-sweater-jacket-fleecejacke.jpg",
+    "productSource": "https://www.bergfreunde.de/patagonia-better-sweater-jacket-fleecejacke/",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-fleece",
-    "name": "Trail Zip Fleecejacke",
-    "en": "TRAIL ZIP FLEECEJACKE",
+    "name": "Jack Wolfskin Taunus 200 FZ M Fleecejacke",
+    "en": "JACK WOLFSKIN / TAUNUS 200 FZ M",
+    "brand": "Jack Wolfskin",
+    "model": "Taunus 200 FZ M",
     "category": "footwear",
-    "price": 79,
+    "price": 89.95,
     "rating": 4.8,
     "reviews": 66,
     "sizes": [
@@ -847,567 +891,619 @@ export const products = [
       "XL"
     ],
     "colors": [
-      "#9c987e",
-      "#535d4c"
+      "#b8af9e"
     ],
-    "desc": "Vielseitige Fleecejacke für den Alltag und gemütliche Outdoor-Momente.",
+    "desc": "Vielseitige Fleecejacke mit hohem Kragen als warme Schicht für Wanderungen.",
     "features": [
-      "Frontreißverschluss",
-      "Angenehme Materialstruktur",
-      "Hoher Halsabschluss",
-      "Als Zwischenschicht tragbar"
+      "Recyceltes Polyesterfleece",
+      "Durchgehender Reißverschluss",
+      "Zwei Seitentaschen",
+      "3-in-1-Zipsystem"
     ],
     "stock": 28,
-    "image": "https://images.pexels.com/photos/15759558/pexels-photo-15759558.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/closeup-of-a-woman-wearing-a-khaki-fleece-tracksuit-closing-a-zipper-15759558/"
+    "remoteImage": "https://img01.ztat.net/article/spp-media-p1/b93e63d7eab64840bb726fa72f60220e/f1301661ee4348b2a6c19cff472359e8.jpg?imwidth=762",
+    "productSource": "https://www.zalando.de/jack-wolfskin-fleecejacke-oyster-ja442g05j-b11.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "ridge-dome",
-    "name": "Ridge Dome Trekkingzelt",
-    "en": "RIDGE DOME TREKKINGZELT",
+    "name": "MSR Elixir 2 Campingzelt",
+    "en": "MSR / ELIXIR 2",
+    "brand": "MSR",
+    "model": "Elixir 2",
     "category": "camping",
-    "price": 249,
+    "price": 329.95,
     "rating": 4.6,
     "reviews": 69,
     "sizes": [
       "2 Personen"
     ],
     "colors": [
-      "#d37931",
-      "#7a7752"
+      "#b9bcb5"
     ],
-    "desc": "Kompaktes Zelt für Abenteuer zwischen Wald und felsigem Gelände.",
+    "desc": "Geräumiges Zweipersonenzelt mit farbcodiertem Gestänge und zwei Eingängen.",
     "features": [
-      "Kuppelkonstruktion",
-      "Kompaktes Packformat",
-      "Belüftungsöffnung",
-      "Abspannmöglichkeiten"
+      "Für zwei Personen",
+      "Farbcodierter Aufbau",
+      "Zwei Apsiden",
+      "Footprint enthalten"
     ],
     "stock": 29,
-    "image": "https://images.pexels.com/photos/27524830/pexels-photo-27524830.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/tent-on-top-of-a-mountain-27524830/"
+    "remoteImage": "https://shop.militaryrange.eu/Content/custom/img_products/10311msr-1.jpg?v=20230110140844",
+    "productSource": "https://shop.militaryrange.eu/product/tent-elixir-2-grey-red",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-camp",
-    "name": "Forest Camp Campingzelt",
-    "en": "FOREST CAMP CAMPINGZELT",
+    "name": "NEMO Dagger OSMO 2P Trekkingzelt",
+    "en": "NEMO / DAGGER OSMO 2P",
+    "brand": "NEMO",
+    "model": "Dagger OSMO 2P",
     "category": "camping",
-    "price": 199,
+    "price": 649.95,
     "rating": 4.9,
     "reviews": 72,
     "sizes": [
       "2 Personen"
     ],
     "colors": [
-      "#3e7391",
-      "#5b6c63"
+      "#9caa56"
     ],
-    "desc": "Ein unkompliziertes Zelt für entspannte Übernachtungen im Grünen.",
+    "desc": "Leichtes Zweipersonenzelt mit geräumigen Apsiden und OSMO-Außengewebe.",
     "features": [
-      "Geschützter Eingangsbereich",
-      "Kuppelform",
-      "Innenliegende Ablagefächer",
-      "Transportbeutel"
+      "OSMO-Gewebe",
+      "Für zwei Personen",
+      "Zwei Eingänge",
+      "Geräumige Apsiden"
     ],
     "stock": 30,
-    "image": "https://images.pexels.com/photos/37406166/pexels-photo-37406166.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/cozy-camping-tent-set-up-near-rustic-cabin-37406166/"
+    "remoteImage": "https://cdn.absolute-snow.co.uk/fullsize/Nemo_Dagger_Osmo_Tents_Birch_Bud_Midnight_Grey_516265-1-1.jpg",
+    "productSource": "https://www.absolute-snow.co.uk/nemo-dagger-osmo-tents%2C-bivvys--extensions?v=516287",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "coast-dome",
-    "name": "Coast Dome Outdoor-Zelt",
-    "en": "COAST DOME OUTDOOR-ZELT",
+    "name": "Naturehike Cloud Up 2 Trekkingzelt",
+    "en": "NATUREHIKE / CLOUD UP 2",
+    "brand": "Naturehike",
+    "model": "Cloud Up 2",
     "category": "camping",
-    "price": 219,
+    "price": 159.95,
     "rating": 4.5,
     "reviews": 75,
     "sizes": [
       "2 Personen"
     ],
     "colors": [
-      "#c4c5b5",
-      "#737d6d"
+      "#9aab83"
     ],
-    "desc": "Dein Rückzugsort für Campingwochenenden mit weitem Blick.",
+    "desc": "Kompaktes zweilagiges Zelt für zwei Personen mit Aluminiumgestänge.",
     "features": [
-      "Kuppelgestänge",
-      "Zweiwandiger Aufbau",
-      "Befestigungspunkte für Abspannleinen",
-      "Übersichtlicher Innenraum"
+      "Für zwei Personen",
+      "20D-Nylon",
+      "Aluminiumgestänge",
+      "Doppellagige Konstruktion"
     ],
     "stock": 31,
-    "image": "https://images.pexels.com/photos/13622597/pexels-photo-13622597.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/white-dome-tent-on-black-rock-formation-near-body-of-water-during-sunset-13622597/"
+    "remoteImage": "https://content1.rozetka.com.ua/goods/images/big/342725319.jpg",
+    "productSource": "https://rozetka.com.ua/277909138/p277909138/",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "dawn-trek",
-    "name": "Dawn Trek Tourenzelt",
-    "en": "DAWN TREK TOURENZELT",
+    "name": "Quechua 2 Seconds Easy Fresh & Black Campingzelt",
+    "en": "QUECHUA / 2 SECONDS EASY FRESH & BLACK",
+    "brand": "Quechua",
+    "model": "2 Seconds Easy Fresh & Black",
     "category": "camping",
-    "price": 239,
+    "price": 159.95,
     "rating": 4.7,
     "reviews": 78,
     "sizes": [
       "2 Personen"
     ],
     "colors": [
-      "#c2aa48",
-      "#6c7552"
+      "#658579"
     ],
-    "desc": "Tourenzelt für frühe Starts und ruhige Nächte in der Natur.",
+    "desc": "Schnell aufstellbares Zweipersonenzelt mit abdunkelnder Fresh-&-Black-Technologie.",
     "features": [
-      "Kompakte Grundfläche",
-      "Belüfteter Innenbereich",
-      "Leicht verstaubar",
-      "Stabile Abspannpunkte"
+      "Für zwei Personen",
+      "Easy-Aufbausystem",
+      "Fresh-&-Black-Gewebe",
+      "Belüftungsöffnungen"
     ],
     "stock": 32,
-    "image": "https://images.pexels.com/photos/33102174/pexels-photo-33102174.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/scenic-mountain-camping-with-tent-at-dawn-33102174/"
+    "remoteImage": "https://contents.mediadecathlon.com/p2579590/k%243a45835c60d271eed886b117a8a4c318/l%E1%BB%81u-c%E1%BA%AFm-tr%E1%BA%A1i-2-ng%C6%B0%E1%BB%9Di-d%E1%BB%B1ng-nhanh-fresh-black-2-seconds-easy-xanh-tr%E1%BA%AFng-quechua-8553541.jpg?f=1920x0&format=auto",
+    "productSource": "https://www.decathlon.vn/p/l%E1%BB%81u-c%E1%BA%AFm-tr%E1%BA%A1i-2-ng%C6%B0%E1%BB%9Di-d%E1%BB%B1ng-nhanh-fresh-black-2-seconds-easy-xanh-tr%E1%BA%AFng-quechua-8553541.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "basecamp-bell",
-    "name": "Basecamp Bell Campingzelt",
-    "en": "BASECAMP BELL CAMPINGZELT",
+    "name": "Coleman Darwin 3 Plus Campingzelt",
+    "en": "COLEMAN / DARWIN 3 PLUS",
+    "brand": "Coleman",
+    "model": "Darwin 3 Plus",
     "category": "camping",
-    "price": 249,
+    "price": 129.95,
     "rating": 4.8,
     "reviews": 81,
     "sizes": [
-      "4 Personen"
+      "3 Personen"
     ],
     "colors": [
-      "#c0ad8b"
+      "#66725b"
     ],
-    "desc": "Geräumiges Zelt für entspannte Campingtage mit Freunden.",
+    "desc": "Kuppelzelt für drei Personen mit zusätzlichem Vorraum für Gepäck.",
     "features": [
-      "Großzügiger Innenraum",
-      "Hoher Mittelbereich",
-      "Breiter Eingang",
-      "Rundum-Abspannung"
+      "Für drei Personen",
+      "Vorraum mit Boden",
+      "Glasfibergestänge",
+      "Belüftungsöffnungen"
     ],
     "stock": 33,
-    "image": "https://images.pexels.com/photos/2376989/pexels-photo-2376989.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/camping-tent-on-grass-lawn-2376989/"
+    "remoteImage": "https://image.ceneostatic.pl/data/products/30167984/i-coleman-darwin-3-plus.jpg",
+    "productSource": "https://www.ceneo.pl/30167984",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-sleep",
-    "name": "Forest Comfort Schlafsack",
-    "en": "FOREST COMFORT SCHLAFSACK",
+    "name": "Sea to Summit Trek TkII Daunenschlafsack",
+    "en": "SEA TO SUMMIT / TREK TKII",
+    "brand": "Sea to Summit",
+    "model": "Trek TkII",
     "category": "camping",
-    "price": 99,
+    "price": 279.95,
     "rating": 4.6,
     "reviews": 84,
     "sizes": [
-      "Standard"
+      "Regular"
     ],
     "colors": [
-      "#7a8a70",
-      "#596756"
+      "#67774b"
     ],
-    "desc": "Gemütlicher Schlafsack für entspannte Nächte auf dem Campingplatz.",
+    "desc": "Geräumiger Daunenschlafsack für Trekking und Camping über mehrere Jahreszeiten.",
     "features": [
-      "Weiches Innenmaterial",
-      "Seitlicher Reißverschluss",
-      "Kompakt verstaubar",
-      "Inklusive Packsack"
+      "650+-Loft-Daunen",
+      "Ultra-Dry-Behandlung",
+      "Zwei-Wege-Reißverschluss",
+      "Als Decke nutzbar"
     ],
     "stock": 34,
-    "image": "https://images.pexels.com/photos/5994750/pexels-photo-5994750.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/photo-of-a-woman-sleeping-in-a-tent-5994750/"
+    "remoteImage": "https://www.naturzeit.com/media/g0/fa/af/1698308215/ee255079-8fd3-4942-8059-367138c1245d-1_71bcc66f7b24bc00.jpg?ts=1698308215",
+    "productSource": "https://www.naturzeit.com/sea-to-summit-trek-tkii/17495",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "camp-air-mat",
-    "name": "Camp Air Isomatte",
-    "en": "CAMP AIR ISOMATTE",
+    "name": "Therm-a-Rest NeoAir XLite NXT Isomatte",
+    "en": "THERM-A-REST / NEOAIR XLITE NXT",
+    "brand": "Therm-a-Rest",
+    "model": "NeoAir XLite NXT",
     "category": "camping",
-    "price": 69,
+    "price": 239.95,
     "rating": 4.9,
     "reviews": 87,
     "sizes": [
-      "183 × 55 cm"
+      "Regular"
     ],
     "colors": [
-      "#6e8262",
-      "#515f4c"
+      "#d7b246"
     ],
-    "desc": "Eine praktische Schlafunterlage für mehr Komfort im Zelt.",
+    "desc": "Leichte aufblasbare Isomatte mit WingLock-Ventil für Trekkingtouren.",
     "features": [
-      "Aufblasbare Konstruktion",
-      "Platzsparend verstaubar",
-      "Strukturierte Liegefläche",
-      "Ventil zum Befüllen"
+      "Aufblasbare Isomatte",
+      "WingLock-Ventil",
+      "Triangular Core Matrix",
+      "Kompaktes Packmaß"
     ],
     "stock": 12,
-    "image": "https://images.pexels.com/photos/31443014/pexels-photo-31443014.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/cozy-camping-tent-setup-with-cookware-31443014/"
+    "remoteImage": "https://images.snowleader.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/T/H/THEA00276_01.jpg",
+    "productSource": "https://www.snowleader.ch/de/neoair-xlite-nxt-THEA00276.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-air-pillow",
-    "name": "Trail Air Campingkissen",
-    "en": "TRAIL AIR CAMPINGKISSEN",
+    "name": "Sea to Summit Aeros Premium Pillow Campingkissen",
+    "en": "SEA TO SUMMIT / AEROS PREMIUM PILLOW",
+    "brand": "Sea to Summit",
+    "model": "Aeros Premium Pillow",
     "category": "camping",
-    "price": 29,
+    "price": 44.95,
     "rating": 4.5,
     "reviews": 90,
     "sizes": [
-      "40 × 30 cm"
+      "Regular"
     ],
     "colors": [
-      "#beb397",
-      "#687459"
+      "#64844c"
     ],
-    "desc": "Kompaktes Campingkissen für entspannte Pausen und Nächte unterwegs.",
+    "desc": "Leichtes aufblasbares Campingkissen mit weicher Oberseite und ergonomischer Form.",
     "features": [
-      "Aufblasbare Form",
-      "Kleines Packmaß",
-      "Angenehme Oberfläche",
-      "Einfaches Luftventil"
+      "Aufblasbare Konstruktion",
+      "Weiches Polyester-Obermaterial",
+      "Ergonomische Form",
+      "Kleiner Packsack"
     ],
     "stock": 13,
-    "image": "https://images.pexels.com/photos/31443013/pexels-photo-31443013.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/camping-gear-inflatable-pillow-on-sleeping-pad-31443013/"
+    "remoteImage": "https://cdn.barrabes.com/product/XLarge/532623.jpg",
+    "productSource": "https://www.barrabes.com/en/sea-to-summit-aeros-premium-pillow/product-44557",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "sunset-stove",
-    "name": "Sunset Trail Campingkocher",
-    "en": "SUNSET TRAIL CAMPINGKOCHER",
+    "name": "Jetboil Flash 1.0 L Kochsystem",
+    "en": "JETBOIL / FLASH 1.0 L",
+    "brand": "Jetboil",
+    "model": "Flash 1.0 L",
     "category": "camping",
-    "price": 89,
+    "price": 149.95,
     "rating": 4.7,
     "reviews": 93,
     "sizes": [
-      "Einheitsgröße"
+      "1 L"
     ],
     "colors": [
-      "#535b50",
-      "#a19c8e"
+      "#333735"
     ],
-    "desc": "Ein kompakter Kocher für warme Mahlzeiten nach einem langen Tag.",
+    "desc": "Kompaktes Kochsystem mit isoliertem Einlitertopf und integrierter Zündung.",
     "features": [
-      "Kompakte Bauform",
-      "Topfauflage",
-      "Regulierbare Flamme",
-      "Gut transportierbar"
+      "1-Liter-Kochtopf",
+      "Isolierende Topfhülle",
+      "Integrierte Zündung",
+      "Farbwechsel-Wärmeindikator"
     ],
     "stock": 14,
-    "image": "https://images.pexels.com/photos/13207659/pexels-photo-13207659.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/cooking-pot-on-a-camping-stove-13207659/"
+    "remoteImage": "https://scandinavianoutdoor.imgix.net/dynamic/productimages/sizes/full/830c56ed-5cae-46b2-96b5-c20302c5fcbd.jpeg?w=800&fm=jpg&q=85",
+    "productSource": "https://scandinavianoutdoor.fr/jetboil/equipement/cuisine-outdoor/rechauds/flash-pcs-10l-blk/",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "night-trail-light",
-    "name": "Night Trail Stirnlampe",
-    "en": "NIGHT TRAIL STIRNLAMPE",
+    "name": "Petzl TIKKA Stirnlampe",
+    "en": "PETZL / TIKKA",
+    "brand": "Petzl",
+    "model": "TIKKA",
     "category": "equipment",
-    "price": 49,
+    "price": 34.95,
     "rating": 4.8,
     "reviews": 96,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#3e4641",
-      "#6a785d"
+      "#4d7999"
     ],
-    "desc": "Freie Hände für deinen Weg bei Dämmerung und Dunkelheit.",
+    "desc": "Kompakte Stirnlampe mit einfacher Bedienung für Camping und Touren.",
     "features": [
+      "Mehrere Leuchtmodi",
+      "Rotlichtfunktion",
       "Verstellbares Kopfband",
-      "Mehrere Leuchtstufen",
-      "Neigbarer Lampenkopf",
       "Kompaktes Gehäuse"
     ],
     "stock": 15,
-    "image": "https://images.pexels.com/photos/762420/pexels-photo-762420.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-person-wearing-a-lighted-headlamp-standing-outdoors-762420/"
+    "remoteImage": "https://content.backcountry.com/images/items/900/PTZ/PTZ009D/BL.jpg",
+    "productSource": "https://www.backcountry.com/petzl-tikka-headlamp",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "alpine-walk-poles",
-    "name": "Alpine Walk Wanderstöcke",
-    "en": "ALPINE WALK WANDERSTÖCKE",
+    "name": "LEKI Makalu Lite Wanderstöcke",
+    "en": "LEKI / MAKALU LITE",
+    "brand": "LEKI",
+    "model": "Makalu Lite",
     "category": "equipment",
-    "price": 79,
+    "price": 119.95,
     "rating": 4.6,
     "reviews": 99,
     "sizes": [
       "Paar"
     ],
     "colors": [
-      "#3f5967",
-      "#353b36"
+      "#333735"
     ],
-    "desc": "Wanderstöcke für gleichmäßigen Rhythmus auf langen Touren.",
+    "desc": "Leichte dreiteilige Trekkingstöcke mit ergonomischen Griffen und Längenverstellung.",
     "features": [
-      "Anpassbare Länge",
-      "Handschlaufen",
-      "Ergonomische Griffe",
-      "Kompakt transportierbar"
+      "Dreiteiliger Aluminiumschaft",
+      "Aergon-Air-Griff",
+      "Speed Lock Plus",
+      "Verstellbare Handschlaufen"
     ],
     "stock": 16,
-    "image": "https://images.pexels.com/photos/8366914/pexels-photo-8366914.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-man-in-blue-jacket-standing-on-mountain-while-holding-a-trekking-poles-8366914/"
+    "remoteImage": "https://images.snowleader.com/cdn-cgi/image/f%3Dauto%2Cfit%3Dscale-down%2Cq%3D85/https%3A/images.snowleader.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/l/e/leki00431_01.jpg",
+    "productSource": "https://www.snowleader.it/it/makalu-lite-LEKI00431.html?srsltid=AfmBOooRWqMr1bS1JbUYsicanp6dipbobRY7MTh2fU2ljpinBMq1DuaO",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "forest-lantern",
-    "name": "Forest Camp Laterne",
-    "en": "FOREST CAMP LATERNE",
+    "name": "Black Diamond Moji Campinglaterne",
+    "en": "BLACK DIAMOND / MOJI",
+    "brand": "Black Diamond",
+    "model": "Moji",
     "category": "equipment",
-    "price": 49,
+    "price": 24.95,
     "rating": 4.9,
     "reviews": 102,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#7a735a",
-      "#3e493e"
+      "#4a4d4d"
     ],
-    "desc": "Laterne im klassischen Stil für gemütliche Abende am Zelt.",
+    "desc": "Kompakte Campinglaterne mit gleichmäßigem Licht und praktischem Aufhängehaken.",
     "features": [
-      "Tragebügel",
-      "Standfeste Form",
-      "Geschützter Leuchtenbereich",
-      "Klassisches Outdoor-Design"
+      "Mattierter Leuchtkörper",
+      "Dimmbare Helligkeit",
+      "Aufhängehaken",
+      "Dual-Fuel-Stromversorgung"
     ],
     "stock": 17,
-    "image": "https://images.pexels.com/photos/22669473/pexels-photo-22669473.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/lamp-on-tent-on-camping-22669473/"
+    "remoteImage": "https://blackdiamondequipment.com/cdn/shop/files/620683_0004_Moji_Lantern_Graphite_02.jpg?v=1742402507&width=800",
+    "productSource": "https://blackdiamondequipment.com/products/moji-lantern",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "dusk-lantern",
-    "name": "Dusk Outdoor-Laterne",
-    "en": "DUSK OUTDOOR-LATERNE",
+    "name": "Goal Zero Lighthouse 600 Campinglaterne",
+    "en": "GOAL ZERO / LIGHTHOUSE 600",
+    "brand": "Goal Zero",
+    "model": "Lighthouse 600",
     "category": "equipment",
-    "price": 59,
+    "price": 89.95,
     "rating": 4.5,
     "reviews": 105,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#4b5547",
-      "#9a8766"
+      "#8f9b42"
     ],
-    "desc": "Stimmungsvolles Licht für dein Lager nach Sonnenuntergang.",
+    "desc": "Wiederaufladbare Campinglaterne mit faltbaren Standfüßen und einstellbarer Beleuchtung.",
     "features": [
-      "Praktischer Aufhängebügel",
-      "Kompakte Bauweise",
-      "Geschützter Leuchtkörper",
-      "Als Tischlicht verwendbar"
+      "Bis zu 600 Lumen",
+      "Einstellbare Rundumbeleuchtung",
+      "Faltbare Standfüße",
+      "USB-Ladefunktion"
     ],
     "stock": 18,
-    "image": "https://images.pexels.com/photos/26611510/pexels-photo-26611510.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/camping-lamp-hanging-on-stick-26611510/"
+    "remoteImage": "https://static-data2.manualslib.com/product-images/aca/3802727/goalzero-lighthouse-600-portable-generator.jpg",
+    "productSource": "https://www.manualslib.com/manual/3802727/Goalzero-Lighthouse-600.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "explorer-compass",
-    "name": "Explorer Taschenkompass",
-    "en": "EXPLORER TASCHENKOMPASS",
+    "name": "SILVA Ranger Kompass",
+    "en": "SILVA / RANGER",
+    "brand": "SILVA",
+    "model": "Ranger",
     "category": "equipment",
-    "price": 39,
+    "price": 34.95,
     "rating": 4.7,
     "reviews": 108,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#9d8e68",
-      "#535d4b"
+      "#526c43"
     ],
-    "desc": "Klassischer Taschenkompass für Orientierung und Kartenarbeit.",
+    "desc": "Grundplattenkompass mit Kartenmaßstäben und Lupe für die Navigation.",
     "features": [
-      "Übersichtliches Zifferblatt",
-      "Schützender Deckel",
-      "Handliches Format",
-      "Öse zur Befestigung"
+      "Transparente Grundplatte",
+      "Kartenmaßstäbe",
+      "Integrierte Lupe",
+      "Leuchtmarkierungen"
     ],
     "stock": 19,
-    "image": "https://images.pexels.com/photos/8231152/pexels-photo-8231152.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-compass-on-a-map-8231152/"
+    "remoteImage": "https://www.outsidesports.co.nz/cdn/shop/files/Silva-Ranger-Compass-Outside-Sports-8007.jpg?v=1727911221&width=800",
+    "productSource": "https://www.outsidesports.co.nz/products/silvaranger",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-compass",
-    "name": "Trail Map Kompass",
-    "en": "TRAIL MAP KOMPASS",
+    "name": "Suunto MC-2 Spiegelkompass",
+    "en": "SUUNTO / MC-2",
+    "brand": "Suunto",
+    "model": "MC-2",
     "category": "equipment",
-    "price": 29,
+    "price": 69.95,
     "rating": 4.8,
     "reviews": 111,
     "sizes": [
-      "Einheitsgröße"
+      "NH"
     ],
     "colors": [
-      "#555d4d",
-      "#3e4941"
+      "#dfd6a7"
     ],
-    "desc": "Ein kompakter Begleiter zum Planen und Erkunden neuer Wege.",
+    "desc": "Spiegelkompass mit einstellbarer Deklination für präzise Kartenarbeit.",
     "features": [
-      "Gut ablesbare Markierungen",
-      "Kompakte Grundfläche",
-      "Für Kartenarbeit geeignet",
-      "Einfach mitzunehmen"
+      "Peilspiegel",
+      "Einstellbare Deklination",
+      "Integrierte Lupe",
+      "Leuchtmarkierungen"
     ],
     "stock": 20,
-    "image": "https://images.pexels.com/photos/8828457/pexels-photo-8828457.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/compass-lying-on-map-8828457/"
+    "remoteImage": "https://us.suunto.com/cdn/shop/files/SS004247001_MC-2_360_IN_D_NH_COMPASS_perspective_f71f91be-585b-496a-a5f4-6ef4af3b43a0.png?v=1719978187&width=800",
+    "productSource": "https://us.suunto.com/products/suunto-mc-2-360-in-d-nh-compass",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "trail-straw-bottle",
-    "name": "Trail Edelstahl-Trinkflasche",
-    "en": "TRAIL EDELSTAHL-TRINKFLASCHE",
+    "name": "CamelBak eddy+ 750 ml Trinkflasche",
+    "en": "CAMELBAK / EDDY+ 750 ML",
+    "brand": "CamelBak",
+    "model": "eddy+ 750 ml",
     "category": "accessories",
-    "price": 34,
+    "price": 19.95,
     "rating": 4.6,
     "reviews": 114,
     "sizes": [
       "750 ml"
     ],
     "colors": [
-      "#a7aaa4",
-      "#565e55"
+      "#557c99"
     ],
-    "desc": "Wiederverwendbare Trinkflasche mit Trinkhalm für deine tägliche Auszeit.",
+    "desc": "Trinkflasche mit ausklappbarem Beißventil und integriertem Trinkhalm.",
     "features": [
-      "Edelstahlgehäuse",
-      "Wiederverwendbarer Trinkhalm",
-      "Schraubdeckel",
-      "Pflegeleichte Form"
+      "750 ml Volumen",
+      "Ausklappbares Beißventil",
+      "Integrierter Trinkhalm",
+      "Tragegriff am Deckel"
     ],
     "stock": 21,
-    "image": "https://images.pexels.com/photos/7879955/pexels-photo-7879955.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-close-up-shot-of-a-stainless-steel-container-with-a-straw-7879955/"
+    "remoteImage": "https://intersport-de.imgdn.net/fsi/server?effects=Pad%28cc%2Cffffff%29%2CMatte%28FFFFFF%29&height=800&source=marktplatz%2Fproduktiv%2FJ16%2F08294225%2F08294225_0_BILD01_20221103.jpg&type=image&width=800",
+    "productSource": "https://www.intersport.de/p/camelbak-trinkflasche-eddy-p1101996",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "citrus-bottle",
-    "name": "Citrus Edelstahlflasche",
-    "en": "CITRUS EDELSTAHLFLASCHE",
+    "name": "Klean Kanteen Classic 800 ml Loop Cap Trinkflasche",
+    "en": "KLEAN KANTEEN / CLASSIC 800 ML LOOP CAP",
+    "brand": "Klean Kanteen",
+    "model": "Classic 800 ml Loop Cap",
     "category": "accessories",
-    "price": 29,
+    "price": 29.95,
     "rating": 4.9,
     "reviews": 117,
     "sizes": [
-      "750 ml"
+      "800 ml"
     ],
     "colors": [
-      "#b6b9ad",
-      "#6c7667"
+      "#a9aea7"
     ],
-    "desc": "Eine schlichte Trinkflasche für Wasser und frische Getränke unterwegs.",
+    "desc": "Schlichte Edelstahl-Trinkflasche mit verschraubbarem Loop-Cap-Deckel.",
     "features": [
-      "Wiederverwendbares Gefäß",
-      "Edelstahloberfläche",
-      "Breite Öffnung",
-      "Handliches Tagesformat"
+      "800 ml Volumen",
+      "Edelstahlgehäuse",
+      "Loop-Cap-Schraubdeckel",
+      "Wiederverwendbar"
     ],
     "stock": 22,
-    "image": "https://images.pexels.com/photos/7880016/pexels-photo-7880016.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/a-person-holding-a-sliced-lemon-7880016/"
+    "remoteImage": "https://cdn.idealo.com/folder/Product/5950/1/5950129/s1_produktbild_max_1/klean-kanteen-classic-800-ml-loop-cap-brushed-stainless.jpg",
+    "productSource": "https://www.idealo.de/preisvergleich/OffersOfProduct/5950129_-classic-800-ml-loop-cap-brushed-stainless-klean-kanteen.html",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "winter-knit-gloves",
-    "name": "Winter Knit Handschuhe",
-    "en": "WINTER KNIT HANDSCHUHE",
+    "name": "Forclaz MT500 Trekkinghandschuhe",
+    "en": "FORCLAZ / MT500",
+    "brand": "Forclaz",
+    "model": "MT500",
     "category": "accessories",
-    "price": 29,
+    "price": 24.95,
     "rating": 4.5,
     "reviews": 120,
     "sizes": [
       "S",
       "M",
-      "L"
+      "L",
+      "XL"
     ],
     "colors": [
-      "#9c9b91",
-      "#595e56"
+      "#262b29"
     ],
-    "desc": "Weiche Strickhandschuhe für kalte Tage und gemütliche Winterspaziergänge.",
+    "desc": "Leichte Trekkinghandschuhe mit verstärkten Handflächen und Touchscreen-Funktion.",
     "features": [
-      "Angenehme Strickstruktur",
-      "Elastische Bündchen",
-      "Flexible Passform",
-      "Leicht verstaubar"
+      "Verstärkte Handflächen",
+      "Touchscreen-kompatibel",
+      "Elastisches Material",
+      "Für kühle Bedingungen"
     ],
     "stock": 23,
-    "image": "https://images.pexels.com/photos/6500565/pexels-photo-6500565.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/person-putting-on-winter-gloves-6500565/"
+    "remoteImage": "https://www.decathlon.com/cdn/shop/files/8655824-product_image-p2264343.jpg?v=1704284106&width=800",
+    "productSource": "https://www.decathlon.com/products/forclaz-mt500-trekking-gloves-335238",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "alpine-beanie",
-    "name": "Alpine Knit Mütze",
-    "en": "ALPINE KNIT MÜTZE",
+    "name": "BUFF Original EcoStretch Multifunktionstuch",
+    "en": "BUFF / ORIGINAL ECOSTRETCH",
+    "brand": "BUFF",
+    "model": "Original EcoStretch",
     "category": "accessories",
-    "price": 24,
+    "price": 19.95,
     "rating": 4.7,
     "reviews": 123,
     "sizes": [
-      "Einheitsgröße"
+      "Erwachsene / One Size"
     ],
     "colors": [
-      "#3b617c",
-      "#7a8271"
+      "#363a37"
     ],
-    "desc": "Eine klassische Strickmütze für kühle Morgen und entspannte Tage draußen.",
+    "desc": "Nahtloses Multifunktionstuch mit Vier-Wege-Stretch für vielseitige Outdoor-Einsätze.",
     "features": [
-      "Weiches Strickmaterial",
-      "Umschlagbund",
-      "Elastische Passform",
-      "Kompaktes Packformat"
+      "Vier-Wege-Stretch",
+      "Nahtlose Schlauchform",
+      "Recyceltes Polyester",
+      "Vielseitig tragbar"
     ],
     "stock": 24,
-    "image": "https://images.pexels.com/photos/11630887/pexels-photo-11630887.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/blue-knitted-cap-on-wooden-table-11630887/"
+    "remoteImage": "https://i1.adis.ws/i/jpl/go_754262_d?h=638&w=638",
+    "productSource": "https://www.gooutdoors.co.uk/19678574/buff-original-ecostretch-buff-19678574",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "ridge-black-glasses",
-    "name": "Ridge Classic Sonnenbrille",
-    "en": "RIDGE CLASSIC SONNENBRILLE",
+    "name": "Oakley Radar EV Path Prizm Road Sportbrille",
+    "en": "OAKLEY / RADAR EV PATH PRIZM ROAD",
+    "brand": "Oakley",
+    "model": "Radar EV Path Prizm Road",
     "category": "accessories",
-    "price": 69,
+    "price": 189.95,
     "rating": 4.8,
     "reviews": 126,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#292e2b"
+      "#252b2a"
     ],
-    "desc": "Schlichte Sonnenbrille für entspannte Ausflüge und den Alltag.",
+    "desc": "Sportbrille mit großem Sichtfeld und Prizm-Road-Glas für kontrastreiche Wahrnehmung.",
     "features": [
-      "Dunkler Rahmen",
-      "Getönte Gläser",
-      "Klassische Bügelform",
-      "Leichtes Design"
+      "Prizm-Road-Glas",
+      "O-Matter-Rahmen",
+      "Unobtainium-Kontaktflächen",
+      "Großes oberes Sichtfeld"
     ],
     "stock": 25,
-    "image": "https://images.pexels.com/photos/12568013/pexels-photo-12568013.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/black-framed-eyeglasses-on-white-wall-12568013/"
+    "remoteImage": "https://assets2.oakley.com/cdn-record-files-pi/118859ce-0557-4364-8f65-a60c00378802/1b16401b-caeb-4f2c-87f5-ad79015defdb/0OO9208__920846__P21__shad__qt.png",
+    "productSource": "https://www.oakleysi.com/en-us/product/W0OO9208?variant=888392243683",
+    "sourceCheckedAt": "2026-11-29"
   },
   {
     "id": "urban-trail-glasses",
-    "name": "Urban Trail Sonnenbrille",
-    "en": "URBAN TRAIL SONNENBRILLE",
+    "name": "Quechua MH570 Kategorie 4 Sonnenbrille",
+    "en": "QUECHUA / MH570 KATEGORIE 4",
+    "brand": "Quechua",
+    "model": "MH570 Kategorie 4",
     "category": "accessories",
-    "price": 59,
+    "price": 39.95,
     "rating": 4.6,
     "reviews": 129,
     "sizes": [
       "Einheitsgröße"
     ],
     "colors": [
-      "#303530",
-      "#7c715e"
+      "#747a76"
     ],
-    "desc": "Unkomplizierter Begleiter für helle Tage zwischen Stadt und Natur.",
+    "desc": "Umschließende Wanderbrille der Kategorie 4 für sehr helle Bergumgebungen.",
     "features": [
-      "Markanter Rahmen",
-      "Getönte Gläser",
-      "Faltbare Bügel",
-      "Alltagstaugliche Form"
+      "Gläser der Kategorie 4",
+      "Seitlicher Schutz",
+      "Umschließender Rahmen",
+      "Nicht für den Straßenverkehr geeignet"
     ],
     "stock": 26,
-    "image": "https://images.pexels.com/photos/31259698/pexels-photo-31259698.jpeg?auto=compress&cs=tinysrgb&w=960",
-    "imageSource": "https://www.pexels.com/photo/modern-sunglasses-and-camera-on-desk-surface-31259698/"
+    "remoteImage": "https://contents.mediadecathlon.com/p1600893/10daef761a82b516c542f50a8ad45303/p1600893.jpg",
+    "productSource": "https://www.decathlon.in/p/8548898/hiking-sunglasses-mh570-category-4-grey",
+    "sourceCheckedAt": "2026-11-29"
   }
 ];
 
+export const products = catalog.map((product) => ({
+  ...product,
+  image: `/images/products/${product.id}.jpg`,
+  imageSource: product.productSource,
+}));
+
+export const catalogPriceMax = Math.ceil(Math.max(...products.map((product) => product.price)) / 10) * 10;
 export const formatPrice = (price) => new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 2 }).format(price);
 export const formatNumber = (value) => new Intl.NumberFormat("de-DE").format(value);

@@ -24,7 +24,7 @@ npm run preview
 
 - **Startseite** mit Hero, Produktkategorien, Bestseller-Sektion und Markenstory.
 - **Shop** mit Kategorien, Preisfilter in Euro, Sortierung und Suche.
-- **Produktdetails** mit echtem Symbolfoto, Fotoquelle, Größen- und Farbauswahl sowie Mengenauswahl.
+- **Produktdetails** mit echtem Produktfoto, verlinkter Modell- und Bildquelle, Größen- und Farbauswahl sowie Mengenauswahl.
 - **Merkliste** und **Warenkorb**, gespeichert im lokalen Browser (`localStorage`).
 - **Demo-Checkout** ohne echte Zahlung oder Übertragung von Kundendaten.
 - **Kollektionen** und **Über uns**.
@@ -36,13 +36,16 @@ Dies ist ausschließlich eine **Frontend-Demo**:
 
 - Keine Datenbank, kein Backend, keine API und kein echter Zahlungsprozess.
 - 50 Produkte in 5 Kategorien: 8 Rucksäcke, 12 Schuhe und Bekleidungsartikel, 12 Campingartikel, 8 Ausrüstungsartikel und 10 Accessoires.
-- Produktdaten, Bewertungen und Lagerzahlen sind Beispiele in `src/data/products.js`. Die zwölf ursprünglichen Produkt-IDs bleiben erhalten.
+- Der Katalog enthält 50 reale, unterschiedliche Markenmodelle, unter anderem von Osprey, deuter, Salomon, Patagonia, MSR, Petzl und Nalgene. `brand`, `model`, `productSource` und `sourceCheckedAt` dokumentieren die Modelle und ihre Quellen. Die zwölf ursprünglichen Produkt-IDs bleiben für bestehende Links erhalten.
+- Preise, Bewertungen, angebotene Größen und Lagerzahlen sind weiterhin Daten des Demo-Shops; sie sind keine Live-Angebote oder Bestandsauskünfte der Hersteller.
 - Alle Preise sind frei gewählte Demopreise in **EUR**, nicht als Umrechnung der ursprünglichen Toman-Preise zu verstehen.
 - Der Gutscheincode `PEAK10` gewährt nur innerhalb dieser Demo 10 % Rabatt.
 - Versand wird ab 150 € kostenlos angezeigt; das ist ebenfalls eine Demoregel.
-- Alle 50 Produkte verwenden unterschiedliche echte Pexels-Fotografien anstelle der ursprünglichen SVG-Illustrationen. Auch Kategorien und Kollektionen verwenden die Katalogfotos.
-- Die Fotos sind illustrative Symbolbilder, keine verifizierten Lieferantenaufnahmen der fiktiven Modelle. Farb- und Größenoptionen ändern das Symbolfoto nicht.
-- Fotos werden über feste URLs von `images.pexels.com` geladen und benötigen eine Internetverbindung. `imageSource` enthält bei jedem Produkt den Link zur Originalaufnahme; die Detailseite verlinkt ebenfalls darauf. Lizenz: https://www.pexels.com/license/
+- Alle 50 Produkte verwenden Fotos der jeweiligen realen Modelle statt allgemeiner Stockfotos oder SVG-Illustrationen. Auch Kategorien und Kollektionen verwenden diese Produktfotos.
+- Optimierte JPEG-Dateien liegen lokal unter `public/images/products/`; zur Anzeige ist keine Verbindung zu einer externen Bildplattform nötig.
+- `remoteImage` und `productSource` enthalten die Herkunft der jeweiligen Aufnahme. Die Detailseite verlinkt auf die Produkt- und Bildquelle. Die abgebildete Modellfarbe wird als einzelne Farboption geführt; Größen sind Demo-Auswahlwerte.
+- Die Bilddateien lassen sich unter Windows mit `./scripts/cache-product-images.ps1` erneut laden. Vorhandene gültige Dateien werden wiederverwendet; `-Refresh` lädt sie neu. Dafür werden Node.js, PowerShell und curl benötigt.
+- Der maximale Preisfilter wird aus dem Katalog berechnet, damit auch teurere Zelte und Trekkingrucksäcke standardmäßig sichtbar sind.
 - Die bisherigen lokalen SVG-Dateien bleiben als ungenutzte Altbestände erhalten; die Landschaftsillustrationen werden weiterhin für die Markenbereiche verwendet.
 - Deutsche Texte, LTR-Layout und Schriften (Manrope/Inter) sind eingestellt.
 

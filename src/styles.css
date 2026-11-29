@@ -99,9 +99,27 @@ body,input,button,textarea,select{direction:ltr}
   align-items:center;
   gap:5px;
   margin-top:12px;
-  color:var(--muted);
+  color:var(--ink-2);
   font-size:11px;
   text-decoration:underline;
   text-underline-offset:3px;
 }
 .photo-credit:hover{color:var(--ink)}
+
+/* Studio product photos stay uncropped, with their original white background. */
+.product-img-wrap img,
+.detail-main-photo img,
+.cart-item-img img{
+  object-fit:contain;
+  background:#fff;
+}
+.product-img-wrap img{padding:14px}
+.detail-main-photo img{padding:24px}
+.cart-item-img img{padding:6px}
+.category-grid .category-tile img,
+.collections-page-grid .collection-large img{
+  object-fit:contain;
+  background:#f4f5f0;
+  padding:16px;
+}
+.collections-page-grid .collection-large img{padding:26px 26px 80px}

@@ -78,6 +78,7 @@ import {
 import {
   categories,
   products,
+  catalogPriceMax,
   formatPrice,
   formatNumber,
 } from "./data/products.js";
@@ -598,7 +599,7 @@ function Home() {
             className="category-tile category-tile-large cat-backpack"
           >
             <div className="category-tile-illustration">
-              <img src={categoryImages.backpack} loading="lazy" decoding="async" alt="Rucksack im Grünen" />
+              <img src={categoryImages.backpack} loading="lazy" decoding="async" alt="Wanderrucksack" />
             </div>
             <div className="category-tile-info">
               <span>01 / ALLES DABEI</span>
@@ -612,7 +613,7 @@ function Home() {
             </div>
           </Link>
           <Link to="/shop?cat=footwear" className="category-tile cat-footwear">
-            <img src={categoryImages.footwear} loading="lazy" decoding="async" alt="Wanderschuhe auf einem Waldweg" />
+            <img src={categoryImages.footwear} loading="lazy" decoding="async" alt="Wanderschuhe" />
             <div className="category-tile-info">
               <span>02 / SICHERER HALT</span>
               <h3>Schuhe & Bekleidung</h3>
@@ -625,7 +626,7 @@ function Home() {
             </div>
           </Link>
           <Link to="/shop?cat=camping" className="category-tile cat-camping">
-            <img src={categoryImages.camping} loading="lazy" decoding="async" alt="Campingzelt im Wald" />
+            <img src={categoryImages.camping} loading="lazy" decoding="async" alt="Trekkingzelt" />
             <div className="category-tile-info">
               <span>03 / DRAUSSEN SEIN</span>
               <h3>Camping</h3>
@@ -816,7 +817,7 @@ function Catalog() {
   const cat = params.get("cat") || "all";
   const [sort, setSort] = useState("featured");
   const [search, setSearch] = useState(params.get("q") || "");
-  const [maxPrice, setMaxPrice] = useState(250);
+  const [maxPrice, setMaxPrice] = useState(catalogPriceMax);
   const [mobileFilters, setMobileFilters] = useState(false);
   const [showCount, setShowCount] = useState(9);
   useEffect(() => {
@@ -910,7 +911,7 @@ function Catalog() {
             <input
               type="range"
               min="20"
-              max="250"
+              max={catalogPriceMax}
               step="10"
               value={maxPrice}
               onChange={(e) => setMaxPrice(Number(e.target.value))}
@@ -918,7 +919,7 @@ function Catalog() {
             />
             <div className="range-price">
               <span>Bis {formatPrice(maxPrice)}</span>
-              <span>250 €</span>
+              <span>{formatPrice(catalogPriceMax)}</span>
             </div>
           </div>
           <div className="filter-promo">
@@ -1000,7 +1001,7 @@ function Catalog() {
                 className="btn btn-dark"
                 onClick={() => {
                   setCat("all");
-                  setMaxPrice(250);
+                  setMaxPrice(catalogPriceMax);
                   setSearch("");
                 }}
               >
@@ -1048,11 +1049,11 @@ function ProductDetail() {
             <div className="detail-main-photo">
               <img src={product.image} decoding="async" alt={product.name} />
               <div className="gallery-caption">
-                GIPFEL GEAR / SYMBOLFOTO
+                GIPFEL GEAR / PRODUKTFOTO
               </div>
             </div>
             <a className="photo-credit" href={product.imageSource} target="_blank" rel="noopener noreferrer">
-              Foto: Pexels <ArrowUpRight size={13} />
+              Produkt- und Bildquelle <ArrowUpRight size={13} />
             </a>
           </div>
           <div className="detail-info">
@@ -1064,7 +1065,7 @@ function ProductDetail() {
               </span>
               <span>({formatNumber(product.reviews)} Bewertungen)</span>
               <span className="stock-dot" />
-              Auf Lager
+              Auf Lager (Demo)
             </div>
             <h1>{product.name}</h1>
             <p className="detail-desc">{product.desc}</p>
